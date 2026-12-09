@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Senseway · Edinburgh sensory map</title><link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.css"><link rel="stylesheet" href="style.css?v=3"><script defer src="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.js"></script><script defer src="map-config.js"></script><script defer src="odour-sources.js?v=2"></script><script defer src="facilities.js"></script><script defer src="app.js?v=3"></script></head>
+<body><div id="map" aria-label="Interactive map of central Edinburgh"></div>
+<section id="odour-legend" class="odour-legend" aria-label="Potential odour legend" hidden>
+  <strong>Potential odour</strong>
+  <div class="odour-legend-scale"><span class="odour-ramp" aria-hidden="true"></span><span>Higher</span><span>Lower</span></div>
+  <span class="odour-legend-key"><i aria-hidden="true"></i> Modelled boundary</span>
+</section>
+<header><a class="brand" href="./"><img src="assets/ca266.svg" alt="">Senseway</a><span>University of Edinburgh</span><button id="help" type="button" aria-label="About Senseway"><img src="assets/c4de6.svg" alt=""></button></header>
+<main>
+<aside class="navigation"><h2>Navigation</h2><div class="place"><img src="assets/15d06.svg" alt=""><span>Starting point<form class="endpoint-search" data-endpoint="start"><label class="sr-only" for="start-query">Search starting point</label><div class="search-row"><input id="start-query" type="search" value="Bristo Square" maxlength="256" required><button type="submit">Search</button></div><div id="start-results" class="search-results"></div></form></span></div><div class="place"><img src="assets/3a082.svg" alt=""><span>Destination<form class="endpoint-search" data-endpoint="end"><label class="sr-only" for="end-query">Search destination</label><div class="search-row"><input id="end-query" type="search" value="Main Library" maxlength="256" required><button type="submit">Search</button></div><div id="end-results" class="search-results"></div></form></span></div>
+<div class="chips"><button data-place="wellbeing" aria-pressed="false">Well-being room</button><button data-place="toilets" aria-pressed="false">Toilets</button><button data-place="library" aria-pressed="false">Library</button></div>
+<h2>Place details</h2><article class="detail" aria-live="polite"><img id="place-photo" class="photo" alt="" hidden><h3 id="place-title">Main Library</h3><p id="place-detail">Library · 30 George Square, Edinburgh</p><a id="place-source" hidden></a><small id="place-credit" hidden><a id="place-photo-source"></a></small></article></aside>
+<section class="centre" aria-label="Route comparison"><p id="map-status" role="status"></p><div class="routebox"><h2>Walking directions</h2><div id="routes"></div><p id="route-detail" aria-live="polite"></p><details id="directions" hidden><summary>Turn-by-turn directions</summary><ol id="steps"></ol></details></div></section>
+<aside class="preferences"><h2>My preferences</h2><div class="prefs">
+<label class="pref noise">Prefer less noise<input type="checkbox" data-layer="noise"></label>
+<label class="pref light">Avoid bright lighting<input type="checkbox" data-layer="light" checked></label>
+<label class="pref smell">Avoid strong smells<input type="checkbox" data-layer="smell" checked></label>
+<label class="pref open">Prefer open spaces<input type="checkbox" data-layer="open" checked></label>
+<label class="pref access">Require step-free access<input type="checkbox" data-layer="access"></label>
+</div><div class="legend" id="legend"></div><div class="actions"><button id="settings">Settings</button><button id="about">About</button></div></aside></main>
+<dialog id="dialog"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div id="dialog-content"></div></dialog>
+</body></html>
