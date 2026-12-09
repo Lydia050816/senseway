@@ -568,6 +568,64 @@ const incidentGeolocate=byId('incident-geolocate');
 const incidentLocationText=byId('incident-location-text');
 const pickBanner=byId('incident-pick');
 const incidentsURL=new URL('api/incidents',location.href);
+const incidentDemo=location.hostname.endsWith('.github.io') || new URLSearchParams(location.search).get('demo')==='1';
+const demoReportKey='senseway-demo-reports:'+incidentsURL.pathname;
+
+function browserReports() {
+  const reports=JSON.parse(localStorage.getItem(demoReportKey)||'[]');
+  const current=reports.filter(report=>Date.parse(report.expiresAt)>Date.now());
+  if(current.length!==reports.length) localStorage.setItem(demoReportKey,JSON.stringify(current));
+  return current;
+}
+function demoIncidentRequest(url,options) {
+  const reports=browserReports();
+  const post=options?.method==='POST';
+  const body=post?JSON.parse(options.body):null;
+  const endpoint=new URL(url).pathname;
+  const json=(value,status=200)=>new Response(JSON.stringify(value),{status,headers:{'Content-Type':'application/json'}});
+  if(endpoint===incidentsURL.pathname){
+    if(!post) return json(reports.map(({photo,replies,authorToken,...report})=>({...report,hasPhoto:!!photo})));
+    const {category,description,point,radius,durationMinutes,photo}=body;
+    if(point[0]<-3.40||point[0]>-3.02||point[1]<55.85||point[1]>56) {
+      return json({error:'Choose a location within the Edinburgh reporting area.'},400);
+    }
+    const id=crypto.randomUUID(),authorToken=crypto.randomUUID(),now=Date.now();
+    reports.push({id,authorToken,category,description:description.trim(),point,radius,durationMinutes,photo,replies:[],
+      createdAt:new Date(now).toISOString(),expiresAt:new Date(now+durationMinutes*60000).toISOString()});
+    localStorage.setItem(demoReportKey,JSON.stringify(reports));
+    return json({id,authorToken,durationMinutes},201);
+  }
+  const report=reports.find(item=>endpoint===incidentsURL.pathname+'/'+item.id+'/discussion');
+  if(!report) return json({error:'This report has expired.'},404);
+  if(!post) return json(report.replies);
+  const reply={id:crypto.randomUUID(),message:body.message,createdAt:new Date().toISOString(),
+    isReporter:body.authorToken===report.authorToken};
+  report.replies.push(reply);
+  localStorage.setItem(demoReportKey,JSON.stringify(reports));
+  return json(reply,201);
+}
+async function fetchIncident(url,options) {
+  if(!incidentDemo) return fetch(url,options);
+  try {
+    if(navigator.locks?.request) return await navigator.locks.request(demoReportKey,()=>demoIncidentRequest(url,options));
+    return demoIncidentRequest(url,options);
+  } catch(error) {
+    const message=error.name==='QuotaExceededError'
+      ?'Browser storage is full. Try again without a photo.'
+      :'Browser storage is unavailable. Allow site storage to save demo reports.';
+    return new Response(JSON.stringify({error:message}),{status:503,headers:{'Content-Type':'application/json'}});
+  }
+}
+if(incidentDemo){
+  incidentDialog.querySelector('p').textContent='Demo mode · Reports and discussion are saved in this browser only.';
+  incidentForm.querySelector('[type="submit"]').textContent='Save demo report';
+  byId('incident-success-title').textContent='Demo report saved';
+  const label=document.createElement('p');
+  label.textContent='Demo · This browser only';
+  label.style.margin='4px 0 0';
+  byId('community-legend').querySelector('strong').after(label);
+}
+
 let incidentPoint, pickingIncident=false, incidentRefresh=0, locationRequest=0;
 
 function setIncidentPoint(lng,lat,label) {
@@ -678,10 +736,10 @@ incidentForm.onsubmit=async event=>{
   cancelLocationRequest();
   button.disabled=true;
   byId('incident-cancel').disabled=true;
-  incidentStatus.textContent='Sharing…';
+  incidentStatus.textContent=incidentDemo?'Saving…':'Sharing…';
   try {
     const photo=await incidentPhoto(fields.get('photo'));
-    const response=await fetch(incidentsURL,{method:'POST',headers:{'Content-Type':'application/json'},
+    const response=await fetchIncident(incidentsURL,{method:'POST',headers:{'Content-Type':'application/json'},
       body:JSON.stringify({category:fields.get('category'),description:fields.get('description'),
         point,radius:Number(fields.get('radius')),durationMinutes:Number(fields.get('durationMinutes')==='custom'?fields.get('customMinutes'):fields.get('durationMinutes')),photo})});
     if(!response.headers.get('content-type')?.includes('application/json')) throw Error('The shared reporting service is unavailable on this site.');
@@ -734,7 +792,12 @@ function openIncident(report) {
   const photo=byId('incident-detail-photo');
   photo.hidden=!report.hasPhoto;
   photo.removeAttribute('src');
-  if(report.hasPhoto) photo.src=incidentsURL.href+'/'+encodeURIComponent(report.id)+'/photo';
+  if(report.hasPhoto) {
+    const url=incidentDemo?browserReports().find(item=>item.id===report.id)?.photo
+      :incidentsURL.href+'/'+encodeURIComponent(report.id)+'/photo';
+    if(url) photo.src=url;
+    else photo.hidden=true;
+  }
   replyForm.reset();
   repliesList.replaceChildren();
   displayedReplies='';
@@ -765,7 +828,7 @@ async function refreshDiscussion() {
   if(!incidentDetail.open||!report||incidentExpired(report)) return;
   const request=++discussionRequest;
   try {
-    const response=await fetch(discussionURL(report.id));
+    const response=await fetchIncident(discussionURL(report.id));
     if(!response.ok) throw Error('Discussion unavailable.');
     const replies=await response.json();
     if(request!==discussionRequest||!incidentDetail.open) return;
@@ -790,7 +853,7 @@ replyForm.onsubmit=async event=>{
   const button=replyForm.querySelector('button');
   button.disabled=true;
   try {
-    const response=await fetch(discussionURL(report.id),{method:'POST',headers:{'Content-Type':'application/json'},
+    const response=await fetchIncident(discussionURL(report.id),{method:'POST',headers:{'Content-Type':'application/json'},
       body:JSON.stringify({message,authorToken:incidentAuthorToken(report.id)})});
     const data=await response.json();
     if(!response.ok) throw Error(data.error||'Could not send your message.');
@@ -841,7 +904,7 @@ async function refreshIncidents() {
   if(!source) return;
   const refresh=++incidentRefresh;
   try {
-    const response=await fetch(incidentsURL,{headers:{Accept:'application/json'}});
+    const response=await fetchIncident(incidentsURL,{headers:{Accept:'application/json'}});
     if(!response.ok || !response.headers.get('content-type')?.includes('application/json')) return;
     const reports=await response.json();
     if(refresh!==incidentRefresh || source!==map?.getSource('incidents')) return;
