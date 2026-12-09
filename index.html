@@ -1,11 +1,16 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Senseway · Edinburgh sensory map</title><link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.css"><link rel="stylesheet" href="style.css?v=3"><script defer src="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.js"></script><script defer src="map-config.js"></script><script defer src="odour-sources.js?v=2"></script><script defer src="facilities.js"></script><script defer src="app.js?v=3"></script></head>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Senseway · Edinburgh sensory map</title><link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.css"><link rel="stylesheet" href="style.css?v=13"><script defer src="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.js"></script><script defer src="map-config.js"></script><script defer src="odour-sources.js?v=3"></script><script defer src="facilities.js"></script><script defer src="app.js?v=13"></script></head>
 <body><div id="map" aria-label="Interactive map of central Edinburgh"></div>
-<section id="odour-legend" class="odour-legend" aria-label="Potential odour legend" hidden>
+<div id="map-legends" class="map-legends" hidden>
+<section id="community-legend" class="map-legend" aria-label="Community reports legend">
+  <strong>Community reports</strong><ul id="community-legend-items"></ul>
+</section>
+<section id="odour-legend" class="map-legend" aria-label="Potential odour legend" hidden>
   <strong>Potential odour</strong>
   <div class="odour-legend-scale"><span class="odour-ramp" aria-hidden="true"></span><span>Higher</span><span>Lower</span></div>
   <span class="odour-legend-key"><i aria-hidden="true"></i> Modelled boundary</span>
 </section>
+</div>
 <header><a class="brand" href="./"><img src="assets/ca266.svg" alt="">Senseway</a><span>University of Edinburgh</span><button id="help" type="button" aria-label="About Senseway"><img src="assets/c4de6.svg" alt=""></button></header>
 <main>
 <aside class="navigation"><h2>Navigation</h2><div class="place"><img src="assets/15d06.svg" alt=""><span>Starting point<form class="endpoint-search" data-endpoint="start"><label class="sr-only" for="start-query">Search starting point</label><div class="search-row"><input id="start-query" type="search" value="Bristo Square" maxlength="256" required><button type="submit">Search</button></div><div id="start-results" class="search-results"></div></form></span></div><div class="place"><img src="assets/3a082.svg" alt=""><span>Destination<form class="endpoint-search" data-endpoint="end"><label class="sr-only" for="end-query">Search destination</label><div class="search-row"><input id="end-query" type="search" value="Main Library" maxlength="256" required><button type="submit">Search</button></div><div id="end-results" class="search-results"></div></form></span></div>
@@ -18,6 +23,69 @@
 <label class="pref smell">Avoid strong smells<input type="checkbox" data-layer="smell" checked></label>
 <label class="pref open">Prefer open spaces<input type="checkbox" data-layer="open" checked></label>
 <label class="pref access">Require step-free access<input type="checkbox" data-layer="access"></label>
-</div><div class="legend" id="legend"></div><div class="actions"><button id="settings">Settings</button><button id="about">About</button></div></aside></main>
+</div><button id="report-incident" type="button"><span aria-hidden="true">＋</span> Report an incident</button><div class="actions"><button id="settings">Settings</button><button id="about">About</button></div></aside></main>
+<div id="incident-pick" hidden><span>Tap the map to set the incident location.</span><button type="button">Cancel</button></div>
+<dialog id="incident-dialog" aria-labelledby="incident-title">
+  <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+  <h2 id="incident-title">Report an incident</h2>
+  <p>Reports are visible to other users for the estimated duration.</p>
+  <form id="incident-form" class="config">
+    <fieldset class="incident-categories">
+      <legend>What happened? <span class="incident-required" aria-hidden="true">*</span></legend>
+      <div id="incident-category-options"></div>
+    </fieldset>
+    <label>Description (optional)<textarea name="description" rows="3" maxlength="500" placeholder="E.g. Cigarette smoke outside the entrance"></textarea></label>
+    <label>Photo (optional)<input name="photo" type="file" accept="image/jpeg,image/png,image/webp"></label>
+    <label>Approximate radius (metres) <span class="incident-required" aria-hidden="true">*</span><input name="radius" type="number" min="5" max="100" value="10" required></label>
+    <label>How much longer do you expect it to last? <span class="incident-required" aria-hidden="true">*</span>
+      <select name="durationMinutes" required>
+        <option value="">Choose an estimated duration</option>
+        <option value="5">5 minutes</option><option value="10">10 minutes</option>
+        <option value="15">15 minutes</option><option value="30">30 minutes</option>
+        <option value="60">1 hour</option><option value="120">2 hours</option><option value="custom">Other…</option>
+      </select>
+    </label>
+    <div id="incident-custom-duration" hidden>
+      <label>Custom duration (minutes) <span class="incident-required" aria-hidden="true">*</span>
+        <input name="customMinutes" type="number" min="1" max="1440" step="1" disabled>
+      </label>
+    </div>
+    <p id="incident-location-label">Incident location <span class="incident-required" aria-hidden="true">*</span><span class="sr-only"> (required)</span></p>
+    <div class="incident-location-actions" role="group" aria-labelledby="incident-location-label">
+      <button id="incident-location" type="button">Choose location on map</button>
+      <button id="incident-geolocate" type="button">Use my current location</button>
+    </div>
+    <p id="incident-location-text" role="status">No location selected</p>
+    <p id="incident-status" role="status"></p>
+    <div class="incident-form-actions">
+      <button id="incident-cancel" type="button">Cancel</button>
+      <button class="incident-share" type="submit">Share report</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="incident-detail" aria-labelledby="incident-detail-title">
+  <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+  <h2 id="incident-detail-title"></h2>
+  <p id="incident-detail-countdown"></p>
+  <p id="incident-detail-meta"></p>
+  <p id="incident-detail-description" hidden></p>
+  <img id="incident-detail-photo" alt="Photo attached to incident report" hidden>
+  <section class="incident-discussion" aria-labelledby="incident-discussion-title">
+    <h3 id="incident-discussion-title">Discussion</h3>
+    <div id="incident-replies" role="log" aria-label="Discussion messages"></div>
+    <p id="incident-discussion-status" role="status"></p>
+    <form id="incident-reply-form">
+      <label class="sr-only" for="incident-reply">Ask a question or write a reply</label>
+      <input id="incident-reply" maxlength="500" required placeholder="Ask a question or reply…">
+      <button type="submit" aria-label="Send message">↑</button>
+    </form>
+  </section>
+</dialog>
+<dialog id="incident-success" aria-labelledby="incident-success-title" aria-describedby="incident-success-detail">
+  <span class="incident-success-icon" aria-hidden="true">✓</span>
+  <h2 id="incident-success-title">Report shared successfully</h2>
+  <p id="incident-success-detail"></p>
+  <form method="dialog"><button type="submit">Back to map</button></form>
+</dialog>
 <dialog id="dialog"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div id="dialog-content"></div></dialog>
 </body></html>

@@ -7,6 +7,33 @@ const endpoints = {start:[-3.18930,55.94592],end:[-3.18915,55.94454]};
 let routeRequest, markers = {};
 const odourData = window.SENSEWAY_ODOUR;
 const odourRamp=[[0,'#c7f2eb'],[0.015,'#82dacf'],[0.045,'#40a89c'],[0.11,'#146a63']];
+const incidentColours={
+  'Smoking':'#9d4d13',
+  'Strong smell':'#794bad',
+  'Loud noise':'#1f61aa',
+  'Crowding':'#a72f61',
+  'Other':'#5b626e'
+};
+for(const [category,colour] of Object.entries(incidentColours)){
+  const key=document.createElement('li');
+  key.style.setProperty('--incident-colour',colour);
+  const swatch=document.createElement('i');
+  swatch.className='incident-swatch';
+  swatch.setAttribute('aria-hidden','true');
+  key.append(swatch,category);
+  byId('community-legend-items').append(key);
+
+  const label=document.createElement('label');
+  label.style.setProperty('--incident-colour',colour);
+  const radio=document.createElement('input');
+  radio.type='radio';
+  radio.name='category';
+  radio.value=category;
+  radio.required=true;
+  radio.defaultChecked=category==='Smoking';
+  label.append(radio,swatch.cloneNode(),category);
+  byId('incident-category-options').append(label);
+}
 const odourLegend=byId('odour-legend');
 odourLegend.style.setProperty('--odour-ramp', 'linear-gradient(to top, '+odourRamp
   .map(([score,colour])=>colour+' '+score/odourRamp.at(-1)[0]*100+'%').join(', ')+')');
@@ -19,12 +46,29 @@ const radians = degrees => degrees * Math.PI / 180;
 const scale = [111320 * Math.cos(radians(centre[1])),110940];
 const offset = (point,x,y) => [point[0]+x/scale[0],point[1]+y/scale[1]];
 const metres = (a,b) => Math.hypot((b[0]-a[0])*scale[0],(b[1]-a[1])*scale[1]);
+const odourBuckets=new Map();
+const odourCell=([lng,lat])=>[
+  Math.floor((lng-centre[0])*scale[0]/maxOdourRadius),
+  Math.floor((lat-centre[1])*scale[1]/maxOdourRadius)
+];
+for(const source of candidates){
+  const key=odourCell(source.point).join(',');
+  if(!odourBuckets.has(key)) odourBuckets.set(key,[]);
+  odourBuckets.get(key).push(source);
+}
 function density(point) {
-  return candidates.reduce((sum,source)=>{
-    const radius=odourData.radii[source.tag];
-    const ratio=metres(point,source.point)/radius;
-    return sum+(ratio<1 ? 3*(1-ratio**2)**2/(Math.PI*radius**2) : 0);
-  },0);
+  const [x,y]=odourCell(point);
+  let score=0;
+  for(let dx=-1;dx<=1;dx++){
+    for(let dy=-1;dy<=1;dy++){
+      for(const source of odourBuckets.get([x+dx,y+dy].join(','))||[]){
+        const radius=odourData.radii[source.tag];
+        const ratio=metres(point,source.point)/radius;
+        if(ratio<1) score+=3*(1-ratio**2)**2/(Math.PI*radius**2);
+      }
+    }
+  }
+  return score;
 }
 function rectangle(p,w,h) {
   return [offset(p,-w,-h),offset(p,w,-h),offset(p,w,h),offset(p,-w,h),offset(p,-w,-h)];
@@ -36,15 +80,8 @@ let selectedFacility=null;
 let map;
 function sync(){
   const active=preferences.filter(box=>box.checked).map(box=>box.dataset.layer);
+  byId('map-legends').hidden=!map?.getLayer('incident-fill');
   odourLegend.hidden=!active.includes('smell')||!map?.getLayer('smell');
-  byId('legend').replaceChildren(...active.filter(key=>key!=='smell').map(key=>{
-    const line=document.createElement('span');
-    line.style.borderLeft='8px solid '+colours[key];
-    line.style.display='block';
-    line.style.paddingLeft='7px';
-    line.textContent=names[key]+' · illustrative';
-    return line;
-  }));
   for(const key of Object.keys(names)) {
     if(map?.getLayer(key)) map.setLayoutProperty(key,'visibility',active.includes(key)?'visible':'none');
   }
@@ -196,9 +233,13 @@ odourPreference.addEventListener('change',()=>{
   if(routeOptions.some(option=>option.id===preferred)) selectRoute(preferred);
 });
 
-async function fetchWalkingRoute(points,signal) {
+async function fetchWalkingRoute(points,signal,via=false) {
   const coordinates=points.map(point=>point.join(',')).join(';');
   const params=new URLSearchParams({geometries:'geojson',overview:'full',steps:'true',access_token:readSetting('token')});
+  if(via) {
+    params.set('continue_straight','true');
+    params.set('waypoints','0;'+(points.length-1));
+  }
   const response=await fetch('https://api.mapbox.com/directions/v5/mapbox/walking/'+coordinates+'?'+params,{signal});
   if(!response.ok) throw Error('Walking directions unavailable');
   const {routes}=await response.json();
@@ -207,20 +248,25 @@ async function fetchWalkingRoute(points,signal) {
   return route;
 }
 
-function routeOdourScore(route) {
+function routeExposure(route) {
   const [south,west,north,east]=odourData.bounds;
   const [marginX,marginY]=offset([0,0],maxOdourRadius,maxOdourRadius);
   const points=route.geometry.coordinates;
   if(!points.every(([x,y])=>x>=west+marginX&&x<=east-marginX&&y>=south+marginY&&y<=north-marginY)) return null;
-  let score=0;
+  let score=0, distance=0;
+  const samples=[];
   for(let i=1;i<points.length;i++){
     const [a,b]=[points[i-1],points[i]], length=metres(a,b);
     for(let start=0;start<length;start+=1){
       const span=Math.min(1,length-start), t=(start+span/2)/length;
-      score+=density([a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t])*span;
+      const point=[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t];
+      const exposure=density(point)*span;
+      if(exposure>0) samples.push({point,at:distance+start+span/2,exposure});
+      score+=exposure;
     }
+    distance+=length;
   }
-  return score;
+  return {score,samples,distance};
 }
 
 const indoorPassage={
@@ -230,19 +276,58 @@ const indoorPassage={
 const routeColours={standard:'#386078',shortest:'#7958a1',lower:'#087f73',indoor:'#ae6a13'};
 let routeOptions=[], routeNote='', selectedRoute='standard';
 
+function localOdourTrials(route,exposure) {
+  if(!exposure?.samples.length) return [];
+  const groups=[];
+  for(const sample of exposure.samples){
+    const latest=groups.at(-1);
+    if(latest&&sample.at-latest.end.at<40){
+      latest.end=sample;
+      latest.weight+=sample.exposure;
+    } else {
+      groups.push({start:sample,end:sample,weight:sample.exposure});
+    }
+  }
+  const coordinates=route.geometry.coordinates;
+  return groups.sort((a,b)=>b.weight-a.weight).slice(0,2).flatMap(({start,end})=>{
+    // Use both ends of the exposed stretch so a waypoint cannot merely add a brief side trip.
+    const before=pointAlong(coordinates,Math.max(10,start.at-22));
+    const after=pointAlong(coordinates,Math.min(exposure.distance-10,end.at+22));
+    const dx=(after[0]-before[0])*scale[0],dy=(after[1]-before[1])*scale[1];
+    const length=Math.hypot(dx,dy);
+    if(length<12) return [];
+    return [24,45].flatMap(width=>[-1,1].map(side=>
+      [before,after].map(point=>offset(point,-dy/length*side*width,dx/length*side*width))
+    ));
+  });
+}
+function pointAlong(points,target) {
+  let travelled=0;
+  for(let i=1;i<points.length;i++){
+    const a=points[i-1],b=points[i],length=metres(a,b);
+    if(length>0&&travelled+length>=target){
+      const t=(target-travelled)/length;
+      return [a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t];
+    }
+    travelled+=length;
+  }
+  return points.at(-1);
+}
 async function getRouteOptions(start,end,baseline,signal) {
-  const initial=routeOdourScore(baseline);
+  const exposure=routeExposure(baseline);
+  const initial=exposure?.score ?? null;
   const dx=(end[0]-start[0])*scale[0], dy=(end[1]-start[1])*scale[1];
   const distance=Math.hypot(dx,dy);
   const midpoint=[(start[0]+end[0])/2,(start[1]+end[1])/2];
   const detour=Math.min(100,Math.max(35,distance*0.3));
-  const trials=distance<25?[]:await Promise.allSettled([-1,1].map(side=>{
-    const waypoint=offset(midpoint,-dy/distance*detour*side,dx/distance*detour*side);
-    return fetchWalkingRoute([start,waypoint,end],signal);
-  }));
+  const broadTrials=distance<25?[]:[-1,1].map(side=>
+    [offset(midpoint,-dy/distance*detour*side,dx/distance*detour*side)]);
+  const localTrials=localOdourTrials(baseline,exposure);
+  const trials=await Promise.allSettled([...broadTrials,...localTrials].map(waypoints=>
+    fetchWalkingRoute([start,...waypoints,end],signal,waypoints.length>1)));
   const alternatives=trials.filter(result=>result.status==='fulfilled').map(result=>result.value);
   const shortest=[baseline,...alternatives].reduce((best,route)=>route.distance<best.distance?route:best);
-  const lower=alternatives.map(route=>({route,score:routeOdourScore(route)}))
+  const lower=alternatives.map(route=>({route,score:routeExposure(route)?.score ?? null}))
     .filter(({route,score})=>initial>0&&score!==null&&score<initial*0.9&&route.duration<=baseline.duration+300)
     .sort((a,b)=>a.score-b.score||a.route.duration-b.route.duration)[0]?.route;
   const options=[{id:'standard',label:shortest===baseline?'Standard · shortest checked':'Standard',route:baseline}];
@@ -430,7 +515,7 @@ const odourLayers=['smell','odour-outline','odour-points'];
 function addOdourLayers(map) {
   for(const id of odourLayers) if(map.getLayer(id)) map.removeLayer(id);
   const source='senseway-odour-screening';
-  map.addSource(source,{type:'geojson',data:new URL('senseway-odour.geojson?v=3',location.href).href,
+  map.addSource(source,{type:'geojson',data:new URL('senseway-odour.geojson?v=4',location.href).href,
     tolerance:0,attribution:'© OpenStreetMap contributors'});
   const area=['==',['get','kind'],'density'];
   map.addLayer({id:'smell',source,type:'fill',filter:area,paint:{'fill-color':['interpolate',['linear'],['get','score'],...odourRamp.flat()],'fill-opacity':0.82,'fill-antialias':false}});
@@ -476,6 +561,321 @@ function viewModeControl() {
     }
   };
 }
+const incidentDialog=byId('incident-dialog');
+const incidentForm=byId('incident-form');
+const incidentStatus=byId('incident-status');
+const incidentGeolocate=byId('incident-geolocate');
+const incidentLocationText=byId('incident-location-text');
+const pickBanner=byId('incident-pick');
+const incidentsURL=new URL('api/incidents',location.href);
+let incidentPoint, pickingIncident=false, incidentRefresh=0, locationRequest=0;
+
+function setIncidentPoint(lng,lat,label) {
+  incidentPoint=[lng,lat];
+  incidentLocationText.textContent=label+' · '+lat.toFixed(5)+', '+lng.toFixed(5);
+}
+function cancelLocationRequest() {
+  locationRequest++;
+  incidentGeolocate.disabled=false;
+}
+incidentDialog.addEventListener('close',cancelLocationRequest);
+byId('incident-cancel').onclick=()=>{
+  cancelLocationRequest();
+  incidentForm.reset();
+  incidentPoint=null;
+  incidentLocationText.textContent='No location selected';
+  cancelLocationRequest();
+  incidentStatus.textContent='';
+  incidentDialog.close();
+};
+incidentGeolocate.onclick=()=>{
+  if(!navigator.geolocation) {
+    incidentStatus.textContent='Current location is unavailable. Choose a location on the map.';
+    return;
+  }
+  const request=++locationRequest;
+  incidentGeolocate.disabled=true;
+  incidentStatus.textContent='Finding your location…';
+  navigator.geolocation.getCurrentPosition(({coords})=>{
+    if(request!==locationRequest||!incidentDialog.open) return;
+    incidentGeolocate.disabled=false;
+    const {longitude,latitude}=coords;
+    if(longitude< -3.40||longitude> -3.02||latitude<55.85||latitude>56) {
+      incidentStatus.textContent='Your current location is outside the Edinburgh reporting area. Choose a point on the map.';
+      return;
+    }
+    setIncidentPoint(longitude,latitude,'Current location');
+    incidentStatus.textContent='';
+  },error=>{
+    if(request!==locationRequest||!incidentDialog.open) return;
+    incidentGeolocate.disabled=false;
+    incidentStatus.textContent=error.code===1
+      ?'Location access is blocked. Allow access in your browser or choose a point on the map.'
+      :'Could not get your current location. Try again or choose a point on the map.';
+  },{timeout:10000,maximumAge:15000});
+};
+
+function finishIncidentPick(point) {
+  pickingIncident=false;
+  pickBanner.hidden=true;
+  document.body.classList.remove('is-picking');
+  if(point) setIncidentPoint(point.lng,point.lat,'Map location');
+  incidentDialog.showModal();
+}
+byId('report-incident').onclick=()=>incidentDialog.showModal();
+byId('incident-location').onclick=()=>{
+  if(!map?.getSource('incidents')) {
+    incidentStatus.textContent='Wait for the map to load before choosing a location.';
+    return;
+  }
+  cancelLocationRequest();
+  incidentStatus.textContent='';
+  incidentDialog.close();
+  pickingIncident=true;
+  pickBanner.hidden=false;
+  document.body.classList.add('is-picking');
+  map.getCanvas().focus();
+};
+pickBanner.querySelector('button').onclick=()=>finishIncidentPick();
+document.addEventListener('keydown',event=>{
+  if(pickingIncident && event.key==='Escape') finishIncidentPick();
+});
+async function incidentPhoto(file) {
+  if(!file?.size) return null;
+  if(file.size>15*1024*1024) throw Error('Choose a photo smaller than 15 MB.');
+  const bitmap=await createImageBitmap(file).catch(()=>{throw Error('Choose a JPEG, PNG or WebP photo.');});
+  try {
+    const canvas=document.createElement('canvas');
+    const ratio=Math.min(1,960/Math.max(bitmap.width,bitmap.height));
+    canvas.width=Math.max(1,Math.round(bitmap.width*ratio));
+    canvas.height=Math.max(1,Math.round(bitmap.height*ratio));
+    const context=canvas.getContext('2d',{alpha:false});
+    context.drawImage(bitmap,0,0,canvas.width,canvas.height);
+    return canvas.toDataURL('image/jpeg',0.77);
+  } finally {
+    bitmap.close();
+  }
+}
+const durationChoice=incidentForm.elements.durationMinutes;
+const customMinutes=incidentForm.elements.customMinutes;
+function syncCustomDuration() {
+  const enabled=durationChoice.value==='custom';
+  byId('incident-custom-duration').hidden=!enabled;
+  customMinutes.disabled=!enabled;
+  customMinutes.required=enabled;
+}
+durationChoice.addEventListener('change',syncCustomDuration);
+incidentForm.addEventListener('reset',()=>queueMicrotask(syncCustomDuration));
+incidentForm.onsubmit=async event=>{
+  event.preventDefault();
+  if(!incidentPoint) {
+    incidentStatus.textContent='Choose the incident location on the map.';
+    return;
+  }
+  const button=incidentForm.querySelector('[type="submit"]');
+  const fields=new FormData(incidentForm);
+  const point=incidentPoint;
+  cancelLocationRequest();
+  button.disabled=true;
+  byId('incident-cancel').disabled=true;
+  incidentStatus.textContent='Sharing…';
+  try {
+    const photo=await incidentPhoto(fields.get('photo'));
+    const response=await fetch(incidentsURL,{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({category:fields.get('category'),description:fields.get('description'),
+        point,radius:Number(fields.get('radius')),durationMinutes:Number(fields.get('durationMinutes')==='custom'?fields.get('customMinutes'):fields.get('durationMinutes')),photo})});
+    if(!response.headers.get('content-type')?.includes('application/json')) throw Error('The shared reporting service is unavailable on this site.');
+    const result=await response.json();
+    if(!response.ok) throw Error(result.error||'Could not share the report.');
+    incidentAuthorToken(result.id,result.authorToken);
+    incidentForm.reset();
+    incidentPoint=null;
+    byId('incident-location-text').textContent='No location selected';
+    incidentStatus.textContent='';
+    incidentDialog.close();
+    const duration=new Intl.NumberFormat('en-GB',{style:'unit',unit:'minute',unitDisplay:'long'});
+    byId('incident-success-detail').textContent='Your report is visible on the map for '+duration.format(result.durationMinutes)+'.';
+    byId('incident-success').showModal();
+    await refreshIncidents();
+  } catch(error) {
+    incidentStatus.textContent=error instanceof TypeError?'The shared reporting service is unavailable. Try again shortly.':error.message;
+  } finally {
+    button.disabled=false;
+    byId('incident-cancel').disabled=false;
+  }
+};
+const incidentDetail=byId('incident-detail');
+const replyForm=byId('incident-reply-form');
+const replyInput=byId('incident-reply');
+const repliesList=byId('incident-replies');
+const discussionStatus=byId('incident-discussion-status');
+const incidentMarkers=new Map();
+let currentIncidents=[], displayedIncident, discussionRequest=0, displayedReplies='';
+const formatReportTime=value=>new Date(value).toLocaleString([], {dateStyle:'medium',timeStyle:'short'});
+const incidentExpired=report=>Date.parse(report.expiresAt)<=Date.now();
+const discussionURL=id=>incidentsURL.href+'/'+encodeURIComponent(id)+'/discussion';
+
+function updateIncidentCountdown() {
+  if(!displayedIncident || !incidentDetail.open) return;
+  const remaining=Math.max(0,Math.ceil((Date.parse(displayedIncident.expiresAt)-Date.now())/1000));
+  const minutes=Math.floor(remaining/60), seconds=remaining%60;
+  byId('incident-detail-countdown').textContent=remaining
+    ? 'Estimated time remaining · '+minutes+'m '+String(seconds).padStart(2,'0')+'s'
+    : 'Estimated duration ended';
+  replyForm.hidden=remaining===0;
+}
+function openIncident(report) {
+  displayedIncident=report;
+  byId('incident-detail-title').textContent=report.category;
+  byId('incident-detail-meta').textContent='Community report · '+report.radius+' m radius · Reported '+formatReportTime(report.createdAt);
+  const description=byId('incident-detail-description');
+  description.textContent=report.description;
+  description.hidden=!report.description;
+  const photo=byId('incident-detail-photo');
+  photo.hidden=!report.hasPhoto;
+  photo.removeAttribute('src');
+  if(report.hasPhoto) photo.src=incidentsURL.href+'/'+encodeURIComponent(report.id)+'/photo';
+  replyForm.reset();
+  repliesList.replaceChildren();
+  displayedReplies='';
+  discussionStatus.textContent='Loading discussion…';
+  incidentDetail.showModal();
+  updateIncidentCountdown();
+  refreshDiscussion();
+}
+function showReplies(replies) {
+  const signature=replies.map(reply=>reply.id).join(',');
+  if(signature!==displayedReplies || !repliesList.childNodes.length) {
+    displayedReplies=signature;
+    const messages=replies.map(reply=>{
+      const item=document.createElement('article');
+      const byline=document.createElement('strong');
+      byline.textContent=(reply.isReporter?'Reporter':'Community member')+' · '+formatReportTime(reply.createdAt);
+      const content=document.createElement('p');
+      content.textContent=reply.message;
+      item.append(byline,content);
+      return item;
+    });
+    repliesList.replaceChildren(...messages);
+    repliesList.scrollTop=repliesList.scrollHeight;
+  }
+}
+async function refreshDiscussion() {
+  const report=displayedIncident;
+  if(!incidentDetail.open||!report||incidentExpired(report)) return;
+  const request=++discussionRequest;
+  try {
+    const response=await fetch(discussionURL(report.id));
+    if(!response.ok) throw Error('Discussion unavailable.');
+    const replies=await response.json();
+    if(request!==discussionRequest||!incidentDetail.open) return;
+    showReplies(replies);
+    discussionStatus.textContent=replies.length?'':'No messages yet.';
+  } catch {
+    if(request===discussionRequest&&incidentDetail.open) discussionStatus.textContent='Discussion unavailable. Retrying shortly.';
+  }
+}
+incidentDetail.addEventListener('close',()=>{displayedIncident=null;discussionRequest++;});
+function incidentAuthorToken(id,value) {
+  try {
+    const key='senseway-incident-author:'+id;
+    if(value) localStorage.setItem(key,value);
+    return localStorage.getItem(key);
+  } catch { return null; }
+}
+replyForm.onsubmit=async event=>{
+  event.preventDefault();
+  const report=displayedIncident, message=replyInput.value.trim();
+  if(!report||incidentExpired(report)||!message) return;
+  const button=replyForm.querySelector('button');
+  button.disabled=true;
+  try {
+    const response=await fetch(discussionURL(report.id),{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({message,authorToken:incidentAuthorToken(report.id)})});
+    const data=await response.json();
+    if(!response.ok) throw Error(data.error||'Could not send your message.');
+    if(displayedIncident!==report) return;
+    replyInput.value='';
+    await refreshDiscussion();
+  } catch(error) {
+    if(displayedIncident===report) discussionStatus.textContent=error.message;
+  } finally {
+    button.disabled=false;
+  }
+};
+function renderIncidents() {
+  const source=map?.getSource('incidents');
+  if(!source) return;
+  const live=currentIncidents.filter(report=>!incidentExpired(report));
+  const ids=new Set(live.map(report=>report.id));
+  for(const [id,marker] of incidentMarkers) {
+    if(ids.has(id)) continue;
+    marker.remove();
+    incidentMarkers.delete(id);
+  }
+  for(const report of live) {
+    if(incidentMarkers.has(report.id)) continue;
+    const button=document.createElement('button');
+    button.type='button';
+    button.className='incident-map-marker';
+    button.style.setProperty('--incident-colour',incidentColours[report.category]||incidentColours.Other);
+    button.setAttribute('role','button');
+    button.setAttribute('aria-label','Open '+report.category.toLowerCase()+' report');
+    button.textContent='!';
+    button.onclick=event=>{
+      if(pickingIncident) return;
+      event.stopPropagation();
+      if(!incidentExpired(report)) openIncident(report);
+    };
+    incidentMarkers.set(report.id,new mapboxgl.Marker({element:button}).setLngLat(report.point).addTo(map));
+  }
+  source.setData(collection(live.map(({point,radius,id,category})=>{
+    const ring=Array.from({length:32},(_,i)=>offset(point,radius*Math.cos(i*Math.PI/16),radius*Math.sin(i*Math.PI/16)));
+    ring.push(ring[0]);
+    return feature('Polygon',[ring],{id,colour:incidentColours[category]||incidentColours.Other});
+  })));
+  currentIncidents=live;
+}
+async function refreshIncidents() {
+  const source=map?.getSource('incidents');
+  if(!source) return;
+  const refresh=++incidentRefresh;
+  try {
+    const response=await fetch(incidentsURL,{headers:{Accept:'application/json'}});
+    if(!response.ok || !response.headers.get('content-type')?.includes('application/json')) return;
+    const reports=await response.json();
+    if(refresh!==incidentRefresh || source!==map?.getSource('incidents')) return;
+    currentIncidents=reports;
+    renderIncidents();
+  } catch { /* Retry on the next refresh. */ }
+}
+function addIncidentLayers(activeMap) {
+  activeMap.addSource('incidents',{type:'geojson',data:collection([])});
+  activeMap.addLayer({id:'incident-fill',source:'incidents',type:'fill',
+    paint:{'fill-color':['get','colour'],'fill-opacity':0.25}});
+  activeMap.addLayer({id:'incident-outline',source:'incidents',type:'line',
+    paint:{'line-color':['get','colour'],'line-width':1.5,'line-dasharray':[2,2]}});
+  activeMap.on('click',event=>{
+    if(pickingIncident) finishIncidentPick(event.lngLat);
+  });
+  activeMap.on('click','incident-fill',event=>{
+    if(pickingIncident || incidentDialog.open || incidentDetail.open) return;
+    const report=currentIncidents.find(item=>item.id===event.features[0].properties.id);
+    if(report&&!incidentExpired(report)) openIncident(report);
+  });
+  renderIncidents();
+  refreshIncidents();
+}
+byId('incident-success').addEventListener('close',()=>byId('report-incident').focus());
+setInterval(()=>{
+  refreshIncidents();
+  refreshDiscussion();
+},10000);
+setInterval(()=>{
+  updateIncidentCountdown();
+  if(currentIncidents.some(incidentExpired)) renderIncidents();
+},1000);
+
 function loadMap(){
   const token=readSetting('token'),style=readSetting('style');
   if(!token||!style){byId('map-status').textContent='Connect your Monochrome style in Settings to enable the live map.';return;}
@@ -483,6 +883,8 @@ function loadMap(){
   routeRequest?.abort();
   for(const request of Object.values(searchRequests)) request.abort();
   markers={};
+  for(const marker of incidentMarkers.values()) marker.remove();
+  incidentMarkers.clear();
   if(map) map.remove();
   byId('map-status').textContent='Loading the map…';
   map=new mapboxgl.Map({container:'map',accessToken:token,style,center:centre,zoom:16.2,pitch:0,projection:'mercator'});
@@ -496,14 +898,17 @@ function loadMap(){
       map.addSource(key,{type:'geojson',data:collection([feature('Polygon',[rectangle(point,24,16)])])});
       map.addLayer({id:key,type:'fill',source:key,paint:{'fill-color':colours[key],'fill-opacity':0.45}});
       map.on('click',key,event=>{
+      if(pickingIncident) return;
         new mapboxgl.Popup().setLngLat(event.lngLat).setText(names[key]+' · Illustrative map layer').addTo(map);
       });
     }
     addOdourLayers(map);
     map.on('click','smell',event=>{
+      if(pickingIncident) return;
       new mapboxgl.Popup().setLngLat(event.lngLat).setText('Potential odour area · Field checks pending').addTo(map);
     });
     map.on('click','odour-points',event=>{
+      if(pickingIncident) return;
       const {name,position}=event.features[0].properties;
       const label=position==='mapped entrance'?'Mapped entrance':'Mapped location';
       new mapboxgl.Popup().setLngLat(event.lngLat).setText([name,label,'Potential odour source'].filter(Boolean).join(' · ')).addTo(map);
@@ -516,13 +921,14 @@ function loadMap(){
       const selected=['boolean',['feature-state','selected'],false];
       map.addLayer({id:fill,type:'fill',source:'facilities',filter,paint:{'fill-color':colour,'fill-opacity':['case',selected,0.52,0.28]}});
       map.addLayer({id:'facility-'+category+'-outline',type:'line',source:'facilities',filter,paint:{'line-color':colour,'line-width':['case',selected,3,2]}});
-      map.on('click',fill,event=>showFacility(event.features[0]));
+      map.on('click',fill,event=>{if(!pickingIncident) showFacility(event.features[0]);});
     }
     renderFacilities();
     map.addSource('routes',{type:'geojson',data:collection([])});
     map.addLayer({id:'selected-route',type:'line',source:'routes',filter:['==',['get','indoor'],false],layout:{'line-cap':'round','line-join':'round','line-sort-key':['case',['get','selected'],1,0]},paint:{'line-color':['get','colour'],'line-width':['case',['get','selected'],6,4],'line-opacity':['case',['get','selected'],1,0.8]}});
     map.addLayer({id:'indoor-route',type:'line',source:'routes',filter:['==',['get','indoor'],true],layout:{'line-cap':'round'},paint:{'line-color':'#fff','line-width':3,'line-dasharray':[1,1.5]}});
     map.on('click','selected-route',event=>{
+      if(pickingIncident) return;
       const next=event.features.find(item=>item.properties.id!==selectedRoute)||event.features[0];
       selectRoute(next.properties.id);
     });
@@ -532,6 +938,7 @@ function loadMap(){
       marker.on('dragend',()=>setEndpoint(key,marker.getLngLat()));
       return [key,marker];
     }));
+    addIncidentLayers(map);
     byId('map-status').textContent='Search for places or drag the pins to adjust your route.';
     updateRoute();
     sync();

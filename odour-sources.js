@@ -1,8 +1,8 @@
 // OpenStreetMap contributors. ODbL.
 window.SENSEWAY_ODOUR = {
   "bounds": [
-    55.941,
-    -3.196,
+    55.936,
+    -3.227,
     55.951,
     -3.182
   ],
@@ -3799,6 +3799,5409 @@ window.SENSEWAY_ODOUR = {
       "tag": "amenity=waste_basket",
       "osm": "node/14338927937",
       "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2217895,
+        55.9387175
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Phatt Fellas",
+      "osm": "node/482369027",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.220707,
+        55.9395738
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Wok and Sambal",
+      "osm": "node/482451725",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2205959,
+        55.9396013
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Mountain Momo",
+      "osm": "node/482452170",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2205281,
+        55.9396181
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Good Burger",
+      "osm": "node/482452571",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2232117,
+        55.9415593
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Dersim Kebab House",
+      "osm": "node/768245637",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2239062,
+        55.9411046
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Chennai's Marina",
+      "osm": "node/817082219",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2262568,
+        55.9394146
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Just Chicken",
+      "osm": "node/859892041",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2183503,
+        55.9455285
+      ],
+      "tag": "amenity=cafe",
+      "name": "AMT Coffee",
+      "osm": "node/1195197753",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.216604,
+        55.9465573
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Chowk 47",
+      "osm": "node/1313882637",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.221834,
+        55.9426119
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Kebabish",
+      "osm": "node/1550116719",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2193949,
+        55.9435115
+      ],
+      "tag": "amenity=restaurant",
+      "name": "First Coast",
+      "osm": "node/1951105628",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2193403,
+        55.9437549
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Mia Italian Kitchen",
+      "osm": "node/1951106765",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.217102,
+        55.9453892
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Pho Viet",
+      "osm": "node/1951116906",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2171685,
+        55.9452977
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Pizza Geeks",
+      "osm": "node/1951117078",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2163737,
+        55.9466669
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Greggs",
+      "osm": "node/1951353941",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2174972,
+        55.9448417
+      ],
+      "tag": "amenity=cafe",
+      "name": "dahné",
+      "osm": "node/1951695679",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.220346,
+        55.9430976
+      ],
+      "tag": "amenity=cafe",
+      "name": "The Clock",
+      "osm": "node/2052777462",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2200151,
+        55.9432552
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Hollywood Burgers and Shakes",
+      "osm": "node/2052777463",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2195949,
+        55.9434367
+      ],
+      "tag": "amenity=restaurant",
+      "name": "La Casa",
+      "osm": "node/2052777464",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2172878,
+        55.9451337
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Chix",
+      "osm": "node/2052777466",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2192354,
+        55.9435656
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Sushiya",
+      "osm": "node/2052777493",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2170383,
+        55.946368
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Rustom",
+      "osm": "node/2071381691",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2212578,
+        55.9460286
+      ],
+      "tag": "amenity=cafe",
+      "name": "Coates Cafe",
+      "osm": "node/2071397511",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2187935,
+        55.9460045
+      ],
+      "tag": "amenity=restaurant",
+      "name": "La Bruschetta",
+      "osm": "node/2071441564",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2203544,
+        55.9460152
+      ],
+      "tag": "amenity=cafe",
+      "name": "Haymarket Café by L&G",
+      "osm": "node/2071470476",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.220699,
+        55.9460203
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Nam",
+      "osm": "node/2073937684",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2218218,
+        55.9458018
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Star Chef",
+      "osm": "node/2074330713",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2161385,
+        55.941861
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Nando's",
+      "osm": "node/2083641524",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2188704,
+        55.9439438
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Kuzina",
+      "osm": "node/2089099589",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2196309,
+        55.9436651
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Locanda De Gusti",
+      "osm": "node/2089103406",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2206366,
+        55.9429336
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Domino's",
+      "osm": "node/2089105508",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2225659,
+        55.9460197
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Makani",
+      "osm": "node/2093845395",
+      "position": "mapped entrance",
+      "entrance": "node/3349693113"
+    },
+    {
+      "point": [
+        -3.2179551,
+        55.9442121
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Xiangbala Hotpot",
+      "osm": "node/2099814531",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2193648,
+        55.9460006
+      ],
+      "tag": "amenity=cafe",
+      "name": "Nomad",
+      "osm": "node/2127365276",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2215457,
+        55.9427728
+      ],
+      "tag": "amenity=restaurant",
+      "name": "hotworld cuisine",
+      "osm": "node/2129876989",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2218963,
+        55.9421838
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Lazeez Tandoori",
+      "osm": "node/2130326578",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2186189,
+        55.9460028
+      ],
+      "tag": "amenity=fast_food",
+      "name": "#Fish Haymarket",
+      "osm": "node/2137551060",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2164193,
+        55.9375487
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Pizza Corner",
+      "osm": "node/2265956894",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2188789,
+        55.9400709
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Wing Sing Inn",
+      "osm": "node/2295319275",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2197869,
+        55.9398253
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Dragon 川府阁",
+      "osm": "node/2295319280",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2247254,
+        55.9405122
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Chickoop",
+      "osm": "node/2375455123",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2187146,
+        55.9437591
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Pizzeria 1926",
+      "osm": "node/2461793338",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.218193,
+        55.9444482
+      ],
+      "tag": "amenity=cafe",
+      "name": "Roasters Artisan Coffee",
+      "osm": "node/2631867926",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2171316,
+        55.9453485
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Los Amigos",
+      "osm": "node/2631867929",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2238711,
+        55.9485654
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/2731922568",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.219491,
+        55.9398994
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Biryani Boys",
+      "osm": "node/3050495814",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2187735,
+        55.9401
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Rosie's",
+      "osm": "node/3050495818",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2175554,
+        55.940446
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Spicy Bite",
+      "osm": "node/3050495820",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2174327,
+        55.9404895
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Fountainpark Fry",
+      "osm": "node/3050495821",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2197128,
+        55.9460057
+      ],
+      "tag": "amenity=cafe",
+      "name": "Arboosh",
+      "osm": "node/3236358998",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2199681,
+        55.9460095
+      ],
+      "tag": "amenity=cafe",
+      "name": "Sandwich Culture",
+      "osm": "node/3236360063",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2200985,
+        55.9460114
+      ],
+      "tag": "amenity=cafe",
+      "name": "Viet Nam House",
+      "osm": "node/3236363908",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2167901,
+        55.9376702
+      ],
+      "tag": "amenity=cafe",
+      "name": "Café Florentin",
+      "osm": "node/3289893675",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2176504,
+        55.945208
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Pizza Station",
+      "osm": "node/3328706600",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2177278,
+        55.945113
+      ],
+      "tag": "amenity=cafe",
+      "name": "Throat Punch Coffee Co",
+      "osm": "node/3328706615",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2176051,
+        55.9452483
+      ],
+      "tag": "amenity=cafe",
+      "name": "Troy",
+      "osm": "node/3349691806",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2208412,
+        55.9460224
+      ],
+      "tag": "shop=bakery",
+      "name": "Flatbread",
+      "osm": "node/3349693095",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2222936,
+        55.9460148
+      ],
+      "tag": "amenity=cafe",
+      "name": "Sunshine Cafe",
+      "osm": "node/3349693096",
+      "position": "mapped entrance",
+      "entrance": "node/3349693111"
+    },
+    {
+      "point": [
+        -3.2186937,
+        55.9460035
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Club Sandwich Cafe",
+      "osm": "node/3349693121",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2165727,
+        55.9374357
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Pasta Evangelists",
+      "osm": "node/3487557795",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2214498,
+        55.942457
+      ],
+      "tag": "amenity=cafe",
+      "name": "Not Just Coffee",
+      "osm": "node/3492897177",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.220818,
+        55.9428176
+      ],
+      "tag": "amenity=cafe",
+      "name": "CJ's Cafe",
+      "osm": "node/3492897179",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2183914,
+        55.9442086
+      ],
+      "tag": "amenity=fast_food",
+      "name": "The Marmaris",
+      "osm": "node/3492897183",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2182592,
+        55.9443428
+      ],
+      "tag": "amenity=cafe",
+      "name": "Qevani's Crepe House",
+      "osm": "node/3492897184",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2216549,
+        55.9423362
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Kockraco",
+      "osm": "node/3492897794",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2217902,
+        55.942239
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Calabar Tastee",
+      "osm": "node/3492897800",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2179399,
+        55.9448193
+      ],
+      "tag": "amenity=cafe",
+      "name": "Medo Cafe",
+      "osm": "node/3492897802",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2190846,
+        55.9399527
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Top Top Szechwan Pot",
+      "osm": "node/3660708778",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2160485,
+        55.9463149
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Chizuru Tei",
+      "osm": "node/3797156111",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2199007,
+        55.9432974
+      ],
+      "tag": "amenity=cafe",
+      "name": "Chapter One",
+      "osm": "node/3966744414",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2185527,
+        55.9460021
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Bubba",
+      "osm": "node/3966744425",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2174785,
+        55.9417168
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Mr Basrai's",
+      "osm": "node/4051569345",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2232811,
+        55.941438
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/4589376302",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2245157,
+        55.9405256
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/4589376303",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2256376,
+        55.9397524
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/4589376304",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2264904,
+        55.9401
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/4589379242",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2266568,
+        55.9394235
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/4589379247",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2164261,
+        55.9466439
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Dimitri's",
+      "osm": "node/4633013735",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2162191,
+        55.9467361
+      ],
+      "tag": "shop=bakery",
+      "name": "Panificio Bread & Bakery",
+      "osm": "node/4633013741",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.216581,
+        55.9418093
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Five Guys",
+      "osm": "node/5191958573",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2169557,
+        55.9416236
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Burger King",
+      "osm": "node/5191958580",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2171205,
+        55.9415398
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Wingstop",
+      "osm": "node/5191958581",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.217974,
+        55.9447719
+      ],
+      "tag": "amenity=cafe",
+      "name": "Twelve Triangles",
+      "osm": "node/5703029432",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2170844,
+        55.948494
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/6177035193",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2222503,
+        55.9422858
+      ],
+      "tag": "amenity=cafe",
+      "name": "St Colmes Parish Church & Saltyard",
+      "osm": "node/6216238691",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.226378,
+        55.9393809
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/6937770644",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2265236,
+        55.9393596
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/6944662370",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2228069,
+        55.9508419
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/7796616525",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2170294,
+        55.9415915
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Heavenly Desserts",
+      "osm": "node/9999426632",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2167465,
+        55.9417184
+      ],
+      "tag": "amenity=fast_food",
+      "name": "KFC",
+      "osm": "node/9999426633",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2219899,
+        55.9501186
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/10676569429",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2166499,
+        55.9457499
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/10915664333",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2170352,
+        55.9456645
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/11231074437",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2233806,
+        55.9414362
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Levante Foods",
+      "osm": "node/11881385591",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2166613,
+        55.9458571
+      ],
+      "tag": "amenity=cafe",
+      "name": "Black Sheep Coffee",
+      "osm": "node/11920169491",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2165098,
+        55.9378368
+      ],
+      "tag": "amenity=cafe",
+      "name": "Bell Bottom Eatery",
+      "osm": "node/12176928541",
+      "position": "mapped entrance",
+      "entrance": "node/4013374921"
+    },
+    {
+      "point": [
+        -3.2170118,
+        55.9377099
+      ],
+      "tag": "amenity=restaurant",
+      "name": "ScotIndian Spices",
+      "osm": "node/12178141131",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2231798,
+        55.9370525
+      ],
+      "tag": "amenity=cafe",
+      "name": "Cafe48",
+      "osm": "node/12299288900",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2230927,
+        55.9461513
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Amalfino Edinburgh",
+      "osm": "node/12357789245",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2189376,
+        55.945291
+      ],
+      "tag": "amenity=cafe",
+      "name": "Timorous Beastie Street Coffee",
+      "osm": "node/12396573783",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2199595,
+        55.938489
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/12519387456",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2199726,
+        55.9384836
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/12519387457",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.216402,
+        55.9397141
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13205028844",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2165069,
+        55.9411316
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207177114",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2173945,
+        55.9408471
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207197171",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.216566,
+        55.9417923
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207197172",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2166746,
+        55.9411457
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207198359",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.216695,
+        55.94109
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207208930",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2184975,
+        55.9403226
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207213088",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2162791,
+        55.9412327
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207224330",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2169832,
+        55.9409514
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207229252",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2168506,
+        55.9410377
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207236759",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2163319,
+        55.941283
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207243528",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2173206,
+        55.9408669
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207243529",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2161372,
+        55.9413292
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207246960",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2171825,
+        55.9409493
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207248833",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2168126,
+        55.9417378
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207248834",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2176632,
+        55.941104
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207250708",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2170538,
+        55.9410001
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207251109",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2171094,
+        55.9409003
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207251518",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.219347,
+        55.9500122
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13438257129",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2195968,
+        55.9469037
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13551361225",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2178798,
+        55.94745
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13551361226",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2160045,
+        55.9391341
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/13775799001",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2161897,
+        55.9391093
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/13775799002",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2175769,
+        55.94574245
+      ],
+      "tag": "amenity=cafe",
+      "name": "Starbucks",
+      "osm": "way/201760727",
+      "position": "feature centre"
+    },
+    {
+      "point": [
+        -3.2200074499999998,
+        55.94213325
+      ],
+      "tag": "amenity=cafe",
+      "name": "Pourboy",
+      "osm": "way/473380615",
+      "position": "feature centre"
+    },
+    {
+      "point": [
+        -3.2094435,
+        55.9361421
+      ],
+      "tag": "amenity=cafe",
+      "name": "Cafe Grande",
+      "osm": "node/499994617",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.208516,
+        55.9364829
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Papillo",
+      "osm": "node/613227825",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2071924,
+        55.9503022
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/811643373",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.206457,
+        55.9504298
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/811643487",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2061161,
+        55.946988
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/811643588",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2082164,
+        55.9435798
+      ],
+      "tag": "amenity=cafe",
+      "name": "Loudon's Cafe & Bakery",
+      "osm": "node/1375266472",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2122608,
+        55.9492642
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Teuchters Bunker",
+      "osm": "node/1427181458",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.208123,
+        55.9366828
+      ],
+      "tag": "amenity=cafe",
+      "name": "Artisan Roast",
+      "osm": "node/1647285890",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2097801,
+        55.9360104
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Greggs",
+      "osm": "node/1660995178",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2096701,
+        55.9360534
+      ],
+      "tag": "amenity=cafe",
+      "name": "Project Coffee",
+      "osm": "node/1660995248",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2084591,
+        55.9365086
+      ],
+      "tag": "shop=bakery",
+      "name": "A la carte",
+      "osm": "node/1661163603",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2076858,
+        55.9369185
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Pret A Manger",
+      "osm": "node/1661487748",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2075184,
+        55.937043
+      ],
+      "tag": "amenity=cafe",
+      "name": "Matcha Sando",
+      "osm": "node/1661487763",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2072244,
+        55.9371959
+      ],
+      "tag": "amenity=cafe",
+      "name": "Toasted",
+      "osm": "node/1661487811",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2080761,
+        55.936819
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Three Birds",
+      "osm": "node/1661487964",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2070613,
+        55.9373808
+      ],
+      "tag": "amenity=cafe",
+      "name": "Coffee Inc",
+      "osm": "node/1661488036",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2065695,
+        55.9375745
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Slice Syndicate",
+      "osm": "node/1661488118",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2159103,
+        55.9463186
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Ignite",
+      "osm": "node/1951138686",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2147801,
+        55.9462644
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Fava",
+      "osm": "node/1951143432",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2124297,
+        55.9460088
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Nishiki",
+      "osm": "node/1951180703",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2122493,
+        55.9460037
+      ],
+      "tag": "shop=bakery",
+      "name": "Jeannie’s Bakery",
+      "osm": "node/1951182208",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2137602,
+        55.9462376
+      ],
+      "tag": "amenity=cafe",
+      "name": "Milk Cafe",
+      "osm": "node/1951338277",
+      "position": "mapped entrance",
+      "entrance": "node/3939948195"
+    },
+    {
+      "point": [
+        -3.2159276,
+        55.9465159
+      ],
+      "tag": "amenity=restaurant",
+      "name": "The Philippine Store-Edinburgh",
+      "osm": "node/1951351180",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2059481,
+        55.948724
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Wagamama",
+      "osm": "node/1951376828",
+      "position": "mapped entrance",
+      "entrance": "node/3284241509"
+    },
+    {
+      "point": [
+        -3.209918,
+        55.9457149
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Scoobys",
+      "osm": "node/1953224319",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2086044,
+        55.9497932
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Chilo's",
+      "osm": "node/1977943201",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2090505,
+        55.9496036
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Taco Bell",
+      "osm": "node/1977943277",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2065925,
+        55.9505222
+      ],
+      "tag": "amenity=fast_food",
+      "name": "McDonald's",
+      "osm": "node/1977943285",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2062515,
+        55.9505828
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Pret A Manger",
+      "osm": "node/1977943304",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2089125,
+        55.9506675
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Hope Izakaya",
+      "osm": "node/1977943356",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2093335,
+        55.950517
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Rendezvous",
+      "osm": "node/1977943378",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2086036,
+        55.9501543
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Greggs",
+      "osm": "node/1977943380",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2064031,
+        55.9505572
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Jollibee",
+      "osm": "node/1977943383",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2082904,
+        55.9498173
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Taco Libre",
+      "osm": "node/1977943405",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2087225,
+        55.950499
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Zizzi",
+      "osm": "node/1977943413",
+      "position": "mapped entrance",
+      "entrance": "node/3239436694"
+    },
+    {
+      "point": [
+        -3.206723,
+        55.9505019
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Kongz",
+      "osm": "node/1977943414",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2151071,
+        55.9472652
+      ],
+      "tag": "amenity=restaurant",
+      "name": "The Palmerston",
+      "osm": "node/2071416503",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2145897,
+        55.9462622
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Rancho",
+      "osm": "node/2071447915",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2144286,
+        55.9466008
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Bluerapa Thai",
+      "osm": "node/2072854988",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2127481,
+        55.9459254
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Pho Vietnam House",
+      "osm": "node/2072865556",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2127968,
+        55.9460033
+      ],
+      "tag": "amenity=fast_food",
+      "name": "bite me!",
+      "osm": "node/2072870003",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2149075,
+        55.9462652
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Pomo Pizzeria",
+      "osm": "node/2072877363",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2157099,
+        55.9469945
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Casserole Wang",
+      "osm": "node/2072883274",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.215571,
+        55.94665
+      ],
+      "tag": "amenity=restaurant",
+      "name": "China Star",
+      "osm": "node/2072889642",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2104986,
+        55.9489342
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Social by Matto",
+      "osm": "node/2073160451",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2102189,
+        55.9494403
+      ],
+      "tag": "amenity=cafe",
+      "name": "Black Sheep Coffee",
+      "osm": "node/2073161538",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.20972,
+        55.9506054
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Evergreen",
+      "osm": "node/2075168622",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2099947,
+        55.9508609
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Dulse Seafood & Wine",
+      "osm": "node/2075188414",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2109601,
+        55.9492824
+      ],
+      "tag": "amenity=fast_food",
+      "name": "O'Briens",
+      "osm": "node/2094727812",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2078244,
+        55.9499431
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Kyloe",
+      "osm": "node/2100392638",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2102991,
+        55.9458311
+      ],
+      "tag": "amenity=cafe",
+      "name": "Brekkie",
+      "osm": "node/2103111398",
+      "position": "mapped entrance",
+      "entrance": "node/3944483287"
+    },
+    {
+      "point": [
+        -3.2120196,
+        55.9496383
+      ],
+      "tag": "amenity=fast_food",
+      "name": "fox & co",
+      "osm": "node/2109800882",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2118969,
+        55.949678
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Herbie",
+      "osm": "node/2109803425",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2061088,
+        55.9459365
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Master",
+      "osm": "node/2112504110",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2068371,
+        55.9459294
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Ben's Bagel",
+      "osm": "node/2112507656",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2126119,
+        55.9460137
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Phriends Food",
+      "osm": "node/2117991480",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2095451,
+        55.9456518
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Yutori",
+      "osm": "node/2120176381",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2064594,
+        55.9440128
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Maki & Ramen",
+      "osm": "node/2120176398",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2108241,
+        55.9491465
+      ],
+      "tag": "amenity=cafe",
+      "name": "Caffè Nero",
+      "osm": "node/2126539512",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2096414,
+        55.9506528
+      ],
+      "tag": "amenity=cafe",
+      "name": "Caffeinate",
+      "osm": "node/2161252503",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2101614,
+        55.9509349
+      ],
+      "tag": "amenity=cafe",
+      "name": "fauna",
+      "osm": "node/2161252508",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2117151,
+        55.9397806
+      ],
+      "tag": "amenity=cafe",
+      "name": "Coffeat",
+      "osm": "node/2265827156",
+      "position": "mapped entrance",
+      "entrance": "node/4315509133"
+    },
+    {
+      "point": [
+        -3.2128714,
+        55.9391826
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Riceworld",
+      "osm": "node/2283518406",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2072376,
+        55.949779
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Dean Banks",
+      "osm": "node/2305497550",
+      "position": "mapped entrance",
+      "entrance": "node/11061280524"
+    },
+    {
+      "point": [
+        -3.2060158,
+        55.9459374
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Noodle Inn",
+      "osm": "node/2335634591",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2112547,
+        55.9428567
+      ],
+      "tag": "amenity=cafe",
+      "name": "Hank's",
+      "osm": "node/2375455113",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2110848,
+        55.9428802
+      ],
+      "tag": "amenity=cafe",
+      "name": "Not Just Coffee",
+      "osm": "node/2375455115",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2112681,
+        55.9437391
+      ],
+      "tag": "amenity=cafe",
+      "name": "Fountain Cafe",
+      "osm": "node/2375455126",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2138318,
+        55.9488559
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Laura's Kitchen",
+      "osm": "node/2385906024",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2125866,
+        55.9462583
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Nok's",
+      "osm": "node/2425759993",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2158007,
+        55.9465746
+      ],
+      "tag": "amenity=restaurant",
+      "name": "The Khukuri",
+      "osm": "node/2509560153",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2110369,
+        55.9459276
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Hà Nôi Street Food",
+      "osm": "node/2582018807",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.210328,
+        55.9490076
+      ],
+      "tag": "amenity=restaurant",
+      "name": "My Home Town",
+      "osm": "node/2582018811",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2073575,
+        55.9367217
+      ],
+      "tag": "amenity=cafe",
+      "name": "Espresso Sandwich Bar",
+      "osm": "node/2611024285",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2104087,
+        55.9489741
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Rishi's Indian Aroma",
+      "osm": "node/2993795244",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2101025,
+        55.9494918
+      ],
+      "tag": "amenity=cafe",
+      "name": "Starbucks",
+      "osm": "node/2993795250",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2072074,
+        55.9469637
+      ],
+      "tag": "amenity=restaurant",
+      "name": "One Square",
+      "osm": "node/3201174956",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2089911,
+        55.9508
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Lennox",
+      "osm": "node/3239436671",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2096447,
+        55.9509363
+      ],
+      "tag": "amenity=restaurant",
+      "name": "PizzaExpress",
+      "osm": "node/3239503573",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2097331,
+        55.9509802
+      ],
+      "tag": "shop=bakery",
+      "name": "Soderberg",
+      "osm": "node/3349693336",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.208734,
+        55.9500967
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Umi",
+      "osm": "node/3397807660",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2085319,
+        55.9498178
+      ],
+      "tag": "amenity=restaurant",
+      "name": "ASK Italian",
+      "osm": "node/3575647783",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2096367,
+        55.9456677
+      ],
+      "tag": "shop=bakery",
+      "name": "Slice of Greece",
+      "osm": "node/3797156109",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2127431,
+        55.9460199
+      ],
+      "tag": "amenity=cafe",
+      "name": "Toasted",
+      "osm": "node/3797156110",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2134296,
+        55.9462809
+      ],
+      "tag": "amenity=fast_food",
+      "name": "No 1 Kebab",
+      "osm": "node/3939948200",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2128214,
+        55.9462604
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Ola Kala",
+      "osm": "node/3939948201",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.212893,
+        55.9462616
+      ],
+      "tag": "shop=bakery",
+      "name": "Ola Orea",
+      "osm": "node/3939948210",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2113269,
+        55.9459816
+      ],
+      "tag": "amenity=cafe",
+      "name": "Honeycomb Tearoom",
+      "osm": "node/3941445045",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2079508,
+        55.9436279
+      ],
+      "tag": "amenity=cafe",
+      "name": "Maison Brew",
+      "osm": "node/3943772357",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2100573,
+        55.9457446
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Rojava",
+      "osm": "node/3944483318",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2066083,
+        55.9439487
+      ],
+      "tag": "amenity=cafe",
+      "name": "La Barantine",
+      "osm": "node/3946330639",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2066991,
+        55.9439096
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Topkapi",
+      "osm": "node/3946332178",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2087688,
+        55.9432032
+      ],
+      "tag": "amenity=cafe",
+      "name": "Fir Espresso Bar",
+      "osm": "node/3955302305",
+      "position": "mapped entrance",
+      "entrance": "node/1947292751"
+    },
+    {
+      "point": [
+        -3.214893,
+        55.9417969
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Papa John's",
+      "osm": "node/3966744421",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.208296,
+        55.9458146
+      ],
+      "tag": "amenity=cafe",
+      "name": "Niko's",
+      "osm": "node/4051569340",
+      "position": "mapped entrance",
+      "entrance": "node/2359631278"
+    },
+    {
+      "point": [
+        -3.2063692,
+        55.9464295
+      ],
+      "tag": "amenity=cafe",
+      "name": "Filmhouse Cafe Bar",
+      "osm": "node/4628725950",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.21599,
+        55.9464902
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Roman Pizza Project",
+      "osm": "node/4633013738",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2095424,
+        55.9493276
+      ],
+      "tag": "amenity=cafe",
+      "name": "CoffeeHub",
+      "osm": "node/4773735457",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2066602,
+        55.9494267
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/5803976170",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2060676,
+        55.950261
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/5803976176",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2060817,
+        55.9499807
+      ],
+      "tag": "amenity=cafe",
+      "name": "The Red Cockerel",
+      "osm": "node/5824366916",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2067011,
+        55.9371945
+      ],
+      "tag": "amenity=cafe",
+      "name": "Sam's Coffee Box",
+      "osm": "node/5850699776",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2064413,
+        55.9379136
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924106321",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2081019,
+        55.9365847
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924106325",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2073455,
+        55.9385932
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924106326",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2092029,
+        55.9362834
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924106327",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2072891,
+        55.9368865
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924106329",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.20903,
+        55.9363382
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924106331",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2075389,
+        55.9363631
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924106334",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2092043,
+        55.9400609
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924106335",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2069915,
+        55.9372262
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924106336",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.209443,
+        55.9402352
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924106338",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.208751,
+        55.9397514
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924106349",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2076004,
+        55.9365832
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924106350",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2126829,
+        55.9422832
+      ],
+      "tag": "amenity=cafe",
+      "name": "Main Street Beanery",
+      "osm": "node/6148145974",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2146158,
+        55.940404
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/6177201971",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.214823,
+        55.9403139
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/6177201972",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.212956,
+        55.9420386
+      ],
+      "tag": "amenity=cafe",
+      "name": "KUBA",
+      "osm": "node/7095385682",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.212878,
+        55.9492208
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/7880690463",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2135439,
+        55.9488146
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/7880690467",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2135855,
+        55.9489092
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/7880690468",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2126534,
+        55.9425761
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Sofia's Lounge",
+      "osm": "node/8463715679",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.211173,
+        55.9428791
+      ],
+      "tag": "amenity=cafe",
+      "name": "The Coffee Cave",
+      "osm": "node/9369889443",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2091652,
+        55.9495513
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Royal Durbar",
+      "osm": "node/9460690761",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.206364,
+        55.937676
+      ],
+      "tag": "amenity=cafe",
+      "name": "The Bonnie Barista",
+      "osm": "node/9999497438",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2064859,
+        55.9499025
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Pulse PlantBased HomeCooking",
+      "osm": "node/11248332737",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2132248,
+        55.9480428
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/11260995837",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2113034,
+        55.9489117
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/11260996137",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2069892,
+        55.9375325
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/11879184342",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2073695,
+        55.9426462
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Slurpers'",
+      "osm": "node/12192885545",
+      "position": "mapped entrance",
+      "entrance": "node/5958441596"
+    },
+    {
+      "point": [
+        -3.2129364,
+        55.9404125
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/12960812192",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2065356,
+        55.9423722
+      ],
+      "tag": "amenity=cafe",
+      "name": "Flow",
+      "osm": "node/13063746368",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2152472,
+        55.9399706
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13205014371",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.21372,
+        55.9496015
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207206240",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2139886,
+        55.9497815
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207213085",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2152821,
+        55.9414292
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13207213086",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.213694,
+        55.9478911
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Korean BBQ",
+      "osm": "node/13647498013",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2103713,
+        55.9453348
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13661186823",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2132899,
+        55.9429658
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13661268850",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2132376,
+        55.9430061
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/13661268852",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2132707,
+        55.9429922
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/13661268853",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2132856,
+        55.9429862
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/13661268854",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2132557,
+        55.9429991
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/13661268855",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2131918,
+        55.9430015
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13661268856",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2132326,
+        55.9429834
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13661268857",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2144072,
+        55.9420969
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13661297601",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2156111,
+        55.9389535
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/13775799005",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2082532,
+        55.9428102
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13784851787",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2110736,
+        55.941626
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13899393089",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2159884,
+        55.9459149
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Pret A Manger",
+      "osm": "node/14196998638",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2048854,
+        55.9449974
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Don @ Tokyo",
+      "osm": "node/276950317",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2038813,
+        55.9395492
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Leftfield",
+      "osm": "node/444778140",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1982404,
+        55.9465541
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Yum Yum",
+      "osm": "node/483035296",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2019698,
+        55.9458886
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Fatt Boyz",
+      "osm": "node/483035644",
+      "position": "mapped entrance",
+      "entrance": "node/3284002902"
+    },
+    {
+      "point": [
+        -3.2039275,
+        55.9406312
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Harajuku Kitchen",
+      "osm": "node/499994245",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2032988,
+        55.9409064
+      ],
+      "tag": "amenity=cafe",
+      "name": "The Treehouse Cafe",
+      "osm": "node/499994305",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2037616,
+        55.9402775
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Hendersons",
+      "osm": "node/499994322",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2047644,
+        55.9475743
+      ],
+      "tag": "amenity=cafe",
+      "name": "Traverse Theatre Bar/cafe",
+      "osm": "node/564724051",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2023243,
+        55.9459225
+      ],
+      "tag": "shop=bakery",
+      "name": "Tasty Buns",
+      "osm": "node/634806215",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2023531,
+        55.9456636
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Braw Brunch",
+      "osm": "node/634839001",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2031541,
+        55.9457099
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Bread Street Brasserie",
+      "osm": "node/634840315",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2047099,
+        55.9450437
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Wutong Hub BBQ & Rice Noodle",
+      "osm": "node/634847378",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.20129,
+        55.9461607
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Peppers",
+      "osm": "node/634848229",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2013829,
+        55.9461271
+      ],
+      "tag": "amenity=cafe",
+      "name": "Mazaj Cafe",
+      "osm": "node/634848891",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2014232,
+        55.9461126
+      ],
+      "tag": "amenity=cafe",
+      "name": "Banh Mi",
+      "osm": "node/634850751",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2018268,
+        55.945965
+      ],
+      "tag": "amenity=cafe",
+      "name": "Greenhouse",
+      "osm": "node/634853402",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.201433,
+        55.9462297
+      ],
+      "tag": "amenity=cafe",
+      "name": "Preacher's Patisserie",
+      "osm": "node/634860211",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2016068,
+        55.9463009
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Wutong Hub",
+      "osm": "node/634860914",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2027315,
+        55.9467764
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Kabul Kitchen",
+      "osm": "node/634864793",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2031608,
+        55.9459875
+      ],
+      "tag": "amenity=cafe",
+      "name": "The Source Coffee Roasters",
+      "osm": "node/634866255",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2052214,
+        55.945924
+      ],
+      "tag": "amenity=cafe",
+      "name": "Black Sheep Coffee",
+      "osm": "node/635745105",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2052453,
+        55.9459892
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Fresh Mex",
+      "osm": "node/635745118",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2052487,
+        55.9446356
+      ],
+      "tag": "amenity=cafe",
+      "name": "Costa",
+      "osm": "node/659818383",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2059639,
+        55.9379865
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Cardoon",
+      "osm": "node/669951446",
+      "position": "mapped entrance",
+      "entrance": "node/4928895352"
+    },
+    {
+      "point": [
+        -3.1983768,
+        55.9423597
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/761696427",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2033392,
+        55.9421578
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/761696484",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2004891,
+        55.9421588
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/761696490",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2054984,
+        55.9505534
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/811643446",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2052108,
+        55.9506016
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/811643465",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2055723,
+        55.9455861
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/811643485",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.20022,
+        55.9481275
+      ],
+      "tag": "amenity=cafe",
+      "name": "Tea rooms",
+      "osm": "node/1356336498",
+      "position": "mapped entrance",
+      "entrance": "node/6410497789"
+    },
+    {
+      "point": [
+        -3.2010779,
+        55.9489729
+      ],
+      "tag": "amenity=cafe",
+      "name": "Redcoat Café",
+      "osm": "node/1356336504",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2033131,
+        55.9425706
+      ],
+      "tag": "amenity=fast_food",
+      "name": "ChicKing",
+      "osm": "node/1445570231",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2027881,
+        55.9436384
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Nixos",
+      "osm": "node/1481183711",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2040545,
+        55.9396029
+      ],
+      "tag": "amenity=cafe",
+      "name": "Margot",
+      "osm": "node/1500173592",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2049615,
+        55.9391874
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Thai Lemongrass",
+      "osm": "node/1661647731",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2045579,
+        55.9399075
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Bombay Bistro by Mandeep",
+      "osm": "node/1661691377",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2042657,
+        55.9402923
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Hoi An",
+      "osm": "node/1661691450",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2044108,
+        55.9401209
+      ],
+      "tag": "shop=bakery",
+      "name": "La Barantine",
+      "osm": "node/1661691480",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2059866,
+        55.9463115
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Bread Meats Bread",
+      "osm": "node/1951328191",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2017288,
+        55.9463549
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Timberyard",
+      "osm": "node/1951364889",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2035863,
+        55.9464291
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Kanpai Sushi",
+      "osm": "node/1951370156",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2050718,
+        55.946788
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Spirit of Thai",
+      "osm": "node/1951640191",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2045993,
+        55.9469991
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Konj",
+      "osm": "node/1951641223",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2058551,
+        55.9459399
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Pret A Manger",
+      "osm": "node/1953434783",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2027735,
+        55.9442477
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Piccolino",
+      "osm": "node/2031730349",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2009298,
+        55.9425916
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Gurkha",
+      "osm": "node/2089174652",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2017235,
+        55.9427446
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Non Viet",
+      "osm": "node/2089177361",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2019992,
+        55.9429537
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Thantawan",
+      "osm": "node/2089179081",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2039391,
+        55.9420337
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Guru",
+      "osm": "node/2089184312",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2036511,
+        55.9418227
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Tuk Tuk",
+      "osm": "node/2089186158",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2032805,
+        55.941159
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Chaskaa",
+      "osm": "node/2089220368",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2053151,
+        55.9461798
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Pho",
+      "osm": "node/2099120303",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2059767,
+        55.9443605
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Fountainbridge Fox",
+      "osm": "node/2103111401",
+      "position": "mapped entrance",
+      "entrance": "node/3942070347"
+    },
+    {
+      "point": [
+        -3.2044916,
+        55.9429576
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Yamato",
+      "osm": "node/2103111402",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2041937,
+        55.9429846
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Indaba",
+      "osm": "node/2103111403",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2039334,
+        55.9429188
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Subway",
+      "osm": "node/2103111412",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2059839,
+        55.9479922
+      ],
+      "tag": "amenity=cafe",
+      "name": "Caffè Nero",
+      "osm": "node/2106068170",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2057115,
+        55.9507755
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Shakedown",
+      "osm": "node/2110838463",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.196482,
+        55.9475854
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Made in Italy",
+      "osm": "node/2112475077",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1965988,
+        55.9475589
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Petit Paris",
+      "osm": "node/2112475101",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.19693,
+        55.9474706
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Mamma's",
+      "osm": "node/2112475149",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1975942,
+        55.9473322
+      ],
+      "tag": "amenity=cafe",
+      "name": "Rona's Bistro",
+      "osm": "node/2112475344",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2055566,
+        55.9468534
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Nando's",
+      "osm": "node/2112504106",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2054507,
+        55.9465565
+      ],
+      "tag": "amenity=fast_food",
+      "name": "German Doner Kebab",
+      "osm": "node/2112504107",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2059358,
+        55.9461494
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Pepe's",
+      "osm": "node/2112504108",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2024352,
+        55.943502
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Madurai's",
+      "osm": "node/2125207267",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2025774,
+        55.9432539
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Kome Izakaya",
+      "osm": "node/2125209195",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.200633,
+        55.9457344
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Shinwari",
+      "osm": "node/2125274363",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2046104,
+        55.9466784
+      ],
+      "tag": "amenity=restaurant",
+      "name": "China Red",
+      "osm": "node/2141614115",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.203772,
+        55.9423384
+      ],
+      "tag": "amenity=restaurant",
+      "name": "The Everest",
+      "osm": "node/2177262616",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2033591,
+        55.9433843
+      ],
+      "tag": "amenity=cafe",
+      "name": "seven",
+      "osm": "node/2177262624",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2038618,
+        55.9407113
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Muna's Ethiopian Cuisine",
+      "osm": "node/2177262638",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2026683,
+        55.9416963
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Absolute",
+      "osm": "node/2177262646",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2030503,
+        55.9416271
+      ],
+      "tag": "amenity=cafe",
+      "name": "Comb",
+      "osm": "node/2177262649",
+      "position": "mapped entrance",
+      "entrance": "node/2996317799"
+    },
+    {
+      "point": [
+        -3.2037007,
+        55.9421057
+      ],
+      "tag": "amenity=cafe",
+      "name": "Don't Tell Mama",
+      "osm": "node/2265830362",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2049787,
+        55.9452431
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Fired Dough",
+      "osm": "node/2335634577",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2056917,
+        55.9454456
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Spud Bros Express",
+      "osm": "node/2362561556",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2057237,
+        55.9455435
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Subway",
+      "osm": "node/2362561559",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2056398,
+        55.9453196
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Greggs",
+      "osm": "node/2362561574",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2048314,
+        55.9459288
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Bento Ya by Ishi",
+      "osm": "node/2382624246",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2011968,
+        55.9427892
+      ],
+      "tag": "amenity=cafe",
+      "name": "Beatnik",
+      "osm": "node/2544952782",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2016327,
+        55.9426772
+      ],
+      "tag": "amenity=restaurant",
+      "name": "ong gie",
+      "osm": "node/2582018806",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1997703,
+        55.9463406
+      ],
+      "tag": "amenity=cafe",
+      "name": "Quinn’s Cafe",
+      "osm": "node/2594769141",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2043021,
+        55.9459353
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Home27",
+      "osm": "node/2643336709",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2022568,
+        55.9430993
+      ],
+      "tag": "amenity=cafe",
+      "name": "Nothe",
+      "osm": "node/2702558542",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2024423,
+        55.9432017
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Turkish Döner Inn",
+      "osm": "node/2702558578",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2044775,
+        55.9456931
+      ],
+      "tag": "amenity=cafe",
+      "name": "CuppaPug",
+      "osm": "node/2927742972",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1971164,
+        55.9469137
+      ],
+      "tag": "amenity=cafe",
+      "name": "Castlegate Cafe",
+      "osm": "node/2952835385",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1973176,
+        55.9468574
+      ],
+      "tag": "amenity=cafe",
+      "name": "Zaza's Coffee House",
+      "osm": "node/2952835386",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2014646,
+        55.9443424
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Baguette & Go",
+      "osm": "node/2998254465",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2032601,
+        55.9423984
+      ],
+      "tag": "amenity=cafe",
+      "name": "Razz",
+      "osm": "node/3000236856",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2032578,
+        55.9414661
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Ishiku Wagyu Steakhouse",
+      "osm": "node/3000236859",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.203403,
+        55.9428628
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Street of Beijing",
+      "osm": "node/3000236860",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2032652,
+        55.9413655
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Curran Geal",
+      "osm": "node/3000236862",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2043443,
+        55.9397067
+      ],
+      "tag": "amenity=cafe",
+      "name": "Cairngorm",
+      "osm": "node/3030290442",
+      "position": "mapped entrance",
+      "entrance": "node/3388787836"
+    },
+    {
+      "point": [
+        -3.1960868,
+        55.9487747
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Contini Cannonball",
+      "osm": "node/3084868167",
+      "position": "mapped entrance",
+      "entrance": "node/3084868333"
+    },
+    {
+      "point": [
+        -3.2052742,
+        55.9507256
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Popeyes",
+      "osm": "node/3098537950",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2058896,
+        55.9477339
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Ting Thai Caravan",
+      "osm": "node/3112300367",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2058502,
+        55.9476055
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Frites",
+      "osm": "node/3112300381",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2058665,
+        55.9476526
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Dough Boyz",
+      "osm": "node/3112300386",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2029043,
+        55.950631
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/3173421382",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2053949,
+        55.9464
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Frizzante",
+      "osm": "node/3201174950",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2039181,
+        55.9428862
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Caprinos Pizza",
+      "osm": "node/3201174958",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2050115,
+        55.9459266
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Chicka Ciao's",
+      "osm": "node/3283724000",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1983071,
+        55.9467428
+      ],
+      "tag": "amenity=cafe",
+      "name": "Maison de Moggy",
+      "osm": "node/3286241521",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1981549,
+        55.9467963
+      ],
+      "tag": "amenity=cafe",
+      "name": "Bedrock Coffee",
+      "osm": "node/3286241558",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2015244,
+        55.9462644
+      ],
+      "tag": "amenity=cafe",
+      "name": "Hawker Coffee",
+      "osm": "node/3298301651",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2044356,
+        55.9459336
+      ],
+      "tag": "amenity=cafe",
+      "name": "Greek Artisan Pastries",
+      "osm": "node/3298400408",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2055201,
+        55.9467511
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Sobe",
+      "osm": "node/3298880214",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2044199,
+        55.9466305
+      ],
+      "tag": "amenity=cafe",
+      "name": "POP Coffee",
+      "osm": "node/3298880215",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2032958,
+        55.9409474
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Hajar's Shawarma King",
+      "osm": "node/3349693179",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2032692,
+        55.9424279
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Rio’s Piri Piri",
+      "osm": "node/3349693181",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2030339,
+        55.9422001
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Korean BBQ",
+      "osm": "node/3349693795",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2032031,
+        55.942213
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Al Taglio Pizza",
+      "osm": "node/3349693796",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2034573,
+        55.9432023
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Kurdo Shawarma",
+      "osm": "node/3349693798",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2038702,
+        55.9426987
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Nutan's",
+      "osm": "node/3349693799",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2019691,
+        55.9433155
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Arno & Ringo",
+      "osm": "node/3388706836",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2023048,
+        55.943452
+      ],
+      "tag": "shop=bakery",
+      "name": "Sweet Me Bakery",
+      "osm": "node/3388706838",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2036945,
+        55.9412635
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Quick & Plenty Cafe",
+      "osm": "node/3392654641",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2057119,
+        55.9444272
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Coast and Creel",
+      "osm": "node/3397807658",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2053212,
+        55.9446265
+      ],
+      "tag": "amenity=cafe",
+      "name": "L’artigiano",
+      "osm": "node/3397807663",
+      "position": "mapped entrance",
+      "entrance": "node/3942071072"
+    },
+    {
+      "point": [
+        -3.2037287,
+        55.9422003
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Dumplings of China",
+      "osm": "node/3487561498",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2038403,
+        55.9407465
+      ],
+      "tag": "amenity=cafe",
+      "name": "Loujayne's Khartoum Cafe",
+      "osm": "node/3528825290",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2054087,
+        55.9464389
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Topolabamba",
+      "osm": "node/3667102363",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2056763,
+        55.9453974
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Bento Asian Food Bar",
+      "osm": "node/3667102364",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1998945,
+        55.9378667
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/3778418331",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2007499,
+        55.9389109
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/3778418340",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2032751,
+        55.9412322
+      ],
+      "tag": "amenity=cafe",
+      "name": "Not Just Coffee",
+      "osm": "node/3812519803",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2041758,
+        55.9438658
+      ],
+      "tag": "amenity=restaurant",
+      "name": "La Viola",
+      "osm": "node/3942070349",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2056087,
+        55.9444698
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Rapid Rolls Sandwich Bar",
+      "osm": "node/3942070352",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2058774,
+        55.9459957
+      ],
+      "tag": "amenity=cafe",
+      "name": "Cupp",
+      "osm": "node/3946332183",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2037445,
+        55.9422506
+      ],
+      "tag": "amenity=cafe",
+      "name": "The Colony",
+      "osm": "node/3955302257",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2054028,
+        55.9460831
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Chaakoo Bombay Café",
+      "osm": "node/4205314890",
+      "position": "mapped entrance",
+      "entrance": "node/3298880218"
+    },
+    {
+      "point": [
+        -3.1997018,
+        55.9410328
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/4230287282",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2045115,
+        55.9398562
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/4258387227",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2032584,
+        55.9408481
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/4258387235",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2032361,
+        55.9408491
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/4258387236",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2021157,
+        55.9395589
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/4259458910",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2009123,
+        55.9407021
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/4259458911",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2010847,
+        55.9409865
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/4259458925",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1998313,
+        55.9409915
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/4259458928",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2007891,
+        55.9410339
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/4259458929",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2034772,
+        55.9431038
+      ],
+      "tag": "amenity=cafe",
+      "name": "Books n’ Cup",
+      "osm": "node/4422324044",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.197667,
+        55.9467414
+      ],
+      "tag": "amenity=cafe",
+      "name": "Kick Ass Cafe",
+      "osm": "node/4462415342",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2057212,
+        55.9474921
+      ],
+      "tag": "amenity=cafe",
+      "name": "The Counter",
+      "osm": "node/4465468600",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1967548,
+        55.9470101
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Metro Bar & Brasserie",
+      "osm": "node/4465468601",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1992266,
+        55.9463922
+      ],
+      "tag": "amenity=cafe",
+      "name": "L'étoile",
+      "osm": "node/4465468604",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1995635,
+        55.9463676
+      ],
+      "tag": "amenity=cafe",
+      "name": "The Coffee Mill Cafe",
+      "osm": "node/4548150891",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2039496,
+        55.943266
+      ],
+      "tag": "amenity=cafe",
+      "name": "Ritual Coffee&Co",
+      "osm": "node/4680650785",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1998079,
+        55.9454869
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Mario's Takeaway",
+      "osm": "node/4834148580",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2043097,
+        55.9439675
+      ],
+      "tag": "amenity=cafe",
+      "name": "Italian Aroma Coffee",
+      "osm": "node/4901439772",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2045934,
+        55.947716
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Dine",
+      "osm": "node/5026717446",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2034954,
+        55.9502393
+      ],
+      "tag": "amenity=cafe",
+      "name": "The Fountain Cafe",
+      "osm": "node/5498390488",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2034699,
+        55.9430803
+      ],
+      "tag": "amenity=cafe",
+      "name": "Brew and Chai Cafe",
+      "osm": "node/5641205950",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2040384,
+        55.9501605
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/5803976168",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2045222,
+        55.9503532
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/5803976174",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2055219,
+        55.948804
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/5803976175",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2016488,
+        55.9508512
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/5803976177",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2034311,
+        55.9502565
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/5803976180",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.200091,
+        55.9473117
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/5803976181",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2037446,
+        55.9500672
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/5803976183",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2002835,
+        55.9380036
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5922812308",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2029719,
+        55.9371694
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/5922812312",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1999723,
+        55.937942
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5922812313",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2017838,
+        55.9374827
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5922812316",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.19968,
+        55.9380164
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5922812318",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2031707,
+        55.9380207
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5922829869",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.202134,
+        55.9361369
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5923754794",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2024822,
+        55.9362469
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5923754796",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1982517,
+        55.9393487
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924032534",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1960277,
+        55.9372095
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060532",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1968863,
+        55.936164
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060534",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1961701,
+        55.9378045
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060536",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1990477,
+        55.9371495
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060537",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1967134,
+        55.9384693
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060540",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.196146,
+        55.936858
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060541",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1974468,
+        55.9367168
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060542",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1980021,
+        55.9362886
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060543",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1962828,
+        55.937459
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060545",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1964142,
+        55.9380434
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060551",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1982005,
+        55.9392076
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060553",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1961943,
+        55.9361879
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060558",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1975756,
+        55.936176
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/5924060559",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1979672,
+        55.9361308
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060563",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1988224,
+        55.9361505
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060565",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1976909,
+        55.9370548
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060568",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1978787,
+        55.9386893
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060570",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2055165,
+        55.9366042
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/5924106348",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1978771,
+        55.945442
+      ],
+      "tag": "amenity=cafe",
+      "name": "The Cafe",
+      "osm": "node/5958576793",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2033865,
+        55.9428085
+      ],
+      "tag": "amenity=cafe",
+      "name": "W Squared",
+      "osm": "node/6323928567",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.197794,
+        55.9473792
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Cold Town House",
+      "osm": "node/6343082271",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2045665,
+        55.9392481
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/6514810207",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2030625,
+        55.9401677
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/6612845314",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2058311,
+        55.9376443
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/6634566442",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2019004,
+        55.9428627
+      ],
+      "tag": "amenity=cafe",
+      "name": "Black Rabbit",
+      "osm": "node/6720646285",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1976199,
+        55.9384089
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/6781905472",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2036887,
+        55.9420526
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Pepe's",
+      "osm": "node/7786927315",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1969568,
+        55.9436281
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/8566805542",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2015295,
+        55.9426055
+      ],
+      "tag": "amenity=cafe",
+      "name": "Babka",
+      "osm": "node/8974799926",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2004032,
+        55.9450223
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Thyme",
+      "osm": "node/9348447713",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2030875,
+        55.9441887
+      ],
+      "tag": "amenity=cafe",
+      "name": "A Pinch Of Salt",
+      "osm": "node/10230426816",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2029135,
+        55.9387133
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/10703768733",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2052619,
+        55.936524
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/11879184341",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2047324,
+        55.9459278
+      ],
+      "tag": "amenity=cafe",
+      "name": "ChaHalo",
+      "osm": "node/12009925779",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2033268,
+        55.9482198
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/12853243839",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2047441,
+        55.9487735
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/12853248547",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1988027,
+        55.947331
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/12853249244",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.201085,
+        55.9472598
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13362671303",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2005241,
+        55.9488503
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13415409199",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2005523,
+        55.948336
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13415648553",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2002039,
+        55.9445999
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Mr. Wood Fire",
+      "osm": "node/13428490801",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2037394,
+        55.9428194
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13442523717",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.2025395,
+        55.9435442
+      ],
+      "tag": "amenity=cafe",
+      "name": "Mandala Teahouse",
+      "osm": "node/13845484111",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.196327,
+        55.9474852
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13891690744",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.203244,
+        55.941917
+      ],
+      "tag": "amenity=cafe",
+      "name": "King's Cafe",
+      "osm": "node/14076384831",
+      "position": "mapped entrance",
+      "entrance": "node/4997780680"
+    },
+    {
+      "point": [
+        -3.2023989,
+        55.9443076
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/14246412385",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1872222,
+        55.9393749
+      ],
+      "tag": "amenity=cafe",
+      "name": "Victor Hugo Deli",
+      "osm": "node/276406765",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.194026,
+        55.9362699
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Cafe Artista",
+      "osm": "node/279856985",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1947028,
+        55.9364901
+      ],
+      "tag": "amenity=fast_food",
+      "name": "#Fish",
+      "osm": "node/386060566",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1928507,
+        55.9382657
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Salvatore's",
+      "osm": "node/386060851",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1948383,
+        55.9405804
+      ],
+      "tag": "amenity=cafe",
+      "name": "Pavilion Cafe",
+      "osm": "node/548096434",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1916881,
+        55.9393174
+      ],
+      "tag": "amenity=cafe",
+      "name": "Detour Espresso",
+      "osm": "node/559167270",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1946423,
+        55.9385332
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Sear’s Pizza",
+      "osm": "node/567240131",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1946163,
+        55.9384215
+      ],
+      "tag": "amenity=cafe",
+      "name": "Toast",
+      "osm": "node/686449857",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1857626,
+        55.9408374
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/761696447",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1851263,
+        55.9396994
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/811413994",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1924959,
+        55.9382631
+      ],
+      "tag": "amenity=restaurant",
+      "name": "The Rabbit Hole",
+      "osm": "node/1445583341",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1948598,
+        55.9364336
+      ],
+      "tag": "amenity=cafe",
+      "name": "Cuthbert’s",
+      "osm": "node/1789725718",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1940489,
+        55.9362285
+      ],
+      "tag": "amenity=cafe",
+      "name": "The Sausage Maker",
+      "osm": "node/2335634506",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1952439,
+        55.9381885
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Kasbah",
+      "osm": "node/2335634510",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1951948,
+        55.9385901
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Locale",
+      "osm": "node/2335634582",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1929572,
+        55.9383233
+      ],
+      "tag": "amenity=fast_food",
+      "name": "Gy",
+      "osm": "node/2335634585",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1947065,
+        55.9394657
+      ],
+      "tag": "amenity=cafe",
+      "name": "Leaf & Bean Deli Café",
+      "osm": "node/2541981232",
+      "position": "mapped entrance",
+      "entrance": "node/3210527218"
+    },
+    {
+      "point": [
+        -3.182437,
+        55.940678
+      ],
+      "tag": "amenity=cafe",
+      "name": "Lady & The Bear",
+      "osm": "node/3057700234",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1916482,
+        55.9384679
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Argile Restaurant",
+      "osm": "node/3111236572",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.192747,
+        55.9382649
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Nadair",
+      "osm": "node/3111236573",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.183986,
+        55.940854
+      ],
+      "tag": "amenity=cafe",
+      "name": "Cafe Refresh",
+      "osm": "node/3521487714",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1823797,
+        55.9400686
+      ],
+      "tag": "amenity=cafe",
+      "name": "MF Coffee Shop",
+      "osm": "node/3629521997",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1928625,
+        55.9380856
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/3876815689",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1939905,
+        55.9363123
+      ],
+      "tag": "amenity=cafe",
+      "name": "42 Tea Room",
+      "osm": "node/3966871454",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1842911,
+        55.9408118
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/4124564511",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1843717,
+        55.9407352
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/4124564512",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1844924,
+        55.9405497
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/4124564514",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1856034,
+        55.9380092
+      ],
+      "tag": "amenity=restaurant",
+      "name": "Pomelo",
+      "osm": "node/4460830621",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1953132,
+        55.9395884
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924032535",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1956471,
+        55.9362075
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060535",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1935711,
+        55.9382477
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060546",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1953562,
+        55.9382966
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060548",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1955771,
+        55.9384346
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060550",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1945552,
+        55.9363968
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/5924060552",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1941611,
+        55.9381786
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060562",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1933938,
+        55.9381454
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/5924060564",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1952448,
+        55.9384294
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/5924060573",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1952313,
+        55.9363547
+      ],
+      "tag": "amenity=waste_disposal",
+      "name": "",
+      "osm": "node/5924060575",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1931571,
+        55.9382718
+      ],
+      "tag": "amenity=cafe",
+      "name": "Katero",
+      "osm": "node/7217164120",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1950793,
+        55.9380832
+      ],
+      "tag": "amenity=cafe",
+      "name": "Machina",
+      "osm": "node/9447720629",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1949609,
+        55.9406066
+      ],
+      "tag": "amenity=cafe",
+      "name": "Amla Cafe",
+      "osm": "node/10125996293",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1894595,
+        55.9385695
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/12227884044",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1915478,
+        55.9403263
+      ],
+      "tag": "amenity=waste_basket",
+      "name": "",
+      "osm": "node/13109127745",
+      "position": "mapped point"
+    },
+    {
+      "point": [
+        -3.1949525000000003,
+        55.94044755
+      ],
+      "tag": "amenity=cafe",
+      "name": "The Breakfast Bothy",
+      "osm": "way/473316574",
+      "position": "feature centre"
     }
   ],
   "radii": {
