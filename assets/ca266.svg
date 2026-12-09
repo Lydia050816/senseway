@@ -1,0 +1,30 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="132.045" height="70" viewBox="0 0 132.045 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Senseway / soft logo">
+<g id="Logo / blue" opacity="0.85" filter="url(#filter0_f_0_74)">
+<ellipse cx="45.3408" cy="33.4086" rx="29.4318" ry="19.0909" fill="#49BCFF"/>
+</g>
+<g id="Logo / mint" opacity="0.8" filter="url(#filter1_f_0_74)">
+<ellipse cx="87.4998" cy="31.0226" rx="23.8636" ry="18.2955" fill="#67E7C2"/>
+</g>
+<g id="Logo / path" opacity="0.9" filter="url(#filter2_f_0_74)">
+<ellipse cx="65.2269" cy="35.7949" rx="22.2727" ry="8.75" fill="#D7F7E9"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_74" x="6.3635" y="4.77226" width="77.9545" height="57.2727" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4.77273" result="effect1_foregroundBlur_0_74"/>
+</filter>
+<filter id="filter1_f_0_74" x="54.0907" y="3.18171" width="66.8182" height="55.6818" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4.77273" result="effect1_foregroundBlur_0_74"/>
+</filter>
+<filter id="filter2_f_0_74" x="36.5905" y="20.6812" width="57.2727" height="30.2273" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="3.18182" result="effect1_foregroundBlur_0_74"/>
+</filter>
+</defs>
+</svg>
