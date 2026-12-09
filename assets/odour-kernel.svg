@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="166" viewBox="0 0 640 166" role="img" aria-labelledby="title desc">
+  <title id="title">Two-dimensional quartic kernel</title>
+  <desc id="desc">K i of x equals 3 divided by pi times h i squared, multiplied by the square of 1 minus the squared ratio of d i of x to h i, within the radius. Outside the radius it is zero. D of x is the sum of the source contributions.</desc>
+  <rect x="1" y="1" width="638" height="164" rx="12" fill="#f3f8fb" stroke="#b4c7d5"/>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="25" fill="#132d40">
+    <text x="28" y="67">Kᵢ(x) =</text>
+    <path d="M142 21 Q126 21 126 36 V48 Q126 63 116 63 Q126 63 126 78 V90 Q126 105 142 105" fill="none" stroke="#132d40" stroke-width="2"/>
+    <text x="154" y="49">3/(πhᵢ²) × [1 − (dᵢ(x)/hᵢ)²]²</text>
+    <text x="154" y="88">0</text>
+    <text x="485" y="49">dᵢ(x) &lt; hᵢ</text>
+    <text x="485" y="88">dᵢ(x) ≥ hᵢ</text>
+    <text x="28" y="139">D(x) = ∑ᵢ Kᵢ(x)</text>
+  </g>
+</svg>
