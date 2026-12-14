@@ -3,7 +3,7 @@
 **爱丁堡步行感官地图 · 气味研究演示版**
 **An Edinburgh sensory walking map · Odour research demo**
 
-[**打开交互地图 · Open the interactive demo**](https://lydia050816.github.io/senseway/?view=map) · [中文](#中文) · [English](#english)
+[**打开体验版首页 · Open the Senseway demo**](https://lydia050816.github.io/senseway/?intro=video) · [直接进入地图 · Skip to the map](https://lydia050816.github.io/senseway/?view=map) · [中文](#中文) · [English](#english)
 
 ## 项目演示视频 · Project demo
 
