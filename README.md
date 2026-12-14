@@ -5,6 +5,15 @@
 
 [**打开交互地图 · Open the interactive demo**](https://lydia050816.github.io/senseway/) · [中文](#中文) · [English](#english)
 
+## 项目演示视频 · Project demo
+
+Senseway 是一款以爱丁堡大学周边为试点的感官步行地图。项目探索如何把 OpenStreetMap 标注的潜在气味来源呈现在地图上，并帮助行人根据自己的感官偏好比较步行路线。
+
+Senseway is a sensory walking map prototype for the area around the University of Edinburgh. It uses potential odour sources mapped in OpenStreetMap to explore how sensory preferences can inform walking-route choices.
+
+[**在 YouTube 观看 Senseway 演示 · Watch the Senseway demo on YouTube**](https://www.youtube.com/watch?v=_Qjrs-C9Efc)
+
+
 ## 中文
 
 ### 研究问题与演示范围
