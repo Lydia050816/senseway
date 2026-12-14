@@ -1044,12 +1044,12 @@ byId('close-film').onclick = () => {
 
 const viewParams = new URLSearchParams(location.search);
 const mapAnchors = ['#map-view', '#navigation', '#preferences'];
-const showMap = viewParams.get('intro') !== 'video' &&
+const skipFilm = viewParams.get('intro') !== 'video' &&
   (viewParams.get('view') === 'map' || mapAnchors.includes(location.hash));
-if (showMap) {
-  byId('map-app').hidden = false;
-  sync();
-  loadMap();
-} else {
+if (!skipFilm) {
   byId('project-intro').hidden = false;
+  byId('watch-film').href = '#project-intro';
 }
+byId('map-app').hidden = false;
+sync();
+loadMap();

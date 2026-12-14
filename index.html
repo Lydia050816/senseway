@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Senseway · Edinburgh sensory map</title><link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.css"><link rel="stylesheet" href="style.css?v=17"><script defer src="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.js"></script><script defer src="map-config.js"></script><script defer src="odour-sources.js?v=3"></script><script defer src="facilities.js"></script><script defer src="app.js?v=18"></script></head>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Senseway · Edinburgh sensory map</title><link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.css"><link rel="stylesheet" href="style.css?v=18"><script defer src="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.js"></script><script defer src="map-config.js"></script><script defer src="odour-sources.js?v=3"></script><script defer src="facilities.js"></script><script defer src="app.js?v=19"></script></head>
 <body>
 <div id="project-intro" hidden>
   <section class="film-hero" aria-labelledby="intro-title">
     <div class="film-masthead">
       <div class="film-brand"><img src="assets/ca266.svg" alt="" width="58" height="32"><span>Senseway</span></div>
-      <a class="film-nav-link" href="?view=map">Explore the map <span aria-hidden="true">↗</span></a>
+      <a class="film-nav-link" href="#map-app">Explore the map <span aria-hidden="true">↓</span></a>
     </div>
     <button id="play-intro" type="button" aria-label="Play the Senseway project film">
       <span class="film-play-icon" aria-hidden="true">▶</span>
@@ -17,19 +17,12 @@
     </div>
     <div class="film-caption">
       <h1 id="intro-title">A sensory walking<br>map for Edinburgh</h1>
-      <a href="#project-overview">About the project <span aria-hidden="true">↓</span></a>
-    </div>
-  </section>
-  <section id="project-overview" class="film-overview" aria-labelledby="overview-title">
-    <h2 id="overview-title">Explore Edinburgh with your sensory preferences</h2>
-    <p>See where the map models potential odour around the University of Edinburgh, then compare walking routes through the area.</p>
-    <div class="film-actions">
-      <a class="film-map-link" href="?view=map">Open the interactive map <span aria-hidden="true">↗</span></a>
-      <a href="https://www.youtube.com/watch?v=_Qjrs-C9Efc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      <a href="#map-app">Scroll to the interactive map <span aria-hidden="true">↓</span></a>
+      <a class="film-youtube" href="https://www.youtube.com/watch?v=_Qjrs-C9Efc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
     </div>
   </section>
 </div>
-<div id="map-app" hidden>
+<div id="map-app" tabindex="-1" hidden>
 <header><a class="brand" href="./"><img src="assets/ca266.svg" alt="">Senseway</a><span>University of Edinburgh</span><a id="watch-film" href="?intro=video">Watch film</a><button id="help" type="button" aria-label="About Senseway"><img src="assets/c4de6.svg" alt=""></button></header>
 <nav class="mobile-actions" aria-label="Map tools"><a href="#navigation">Search</a><a href="#preferences">Preferences</a><button id="mobile-report" type="button">Report</button></nav>
 <div class="map-stage" id="map-view" tabindex="-1"><div id="map" aria-label="Interactive map of central Edinburgh"></div>
