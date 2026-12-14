@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Senseway · Edinburgh sensory map</title><link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.css"><link rel="stylesheet" href="style.css?v=18"><script defer src="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.js"></script><script defer src="map-config.js"></script><script defer src="odour-sources.js?v=3"></script><script defer src="facilities.js"></script><script defer src="app.js?v=19"></script></head>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Senseway · Edinburgh sensory map</title><link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.css"><link rel="stylesheet" href="style.css?v=19"><script defer src="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.js"></script><script defer src="map-config.js"></script><script defer src="odour-sources.js?v=3"></script><script defer src="facilities.js"></script><script defer src="app.js?v=20"></script></head>
 <body>
 <div id="project-intro" hidden>
   <section class="film-hero" aria-labelledby="intro-title">
@@ -8,12 +8,11 @@
       <a class="film-nav-link" href="#map-app">Explore the map <span aria-hidden="true">↓</span></a>
     </div>
     <button id="play-intro" type="button" aria-label="Play the Senseway project film">
-      <span class="film-play-icon" aria-hidden="true">▶</span>
-      <span>Play film</span>
+      <span class="film-play-icon" aria-hidden="true"></span>
     </button>
-    <div id="intro-player" hidden>
+    <div id="intro-player" role="region" aria-label="Senseway film player" hidden>
       <div id="film-frame"></div>
-      <button id="close-film" type="button">Close film <span aria-hidden="true">×</span></button>
+      <button id="close-film" type="button" aria-label="Close film">×</button>
     </div>
     <div class="film-caption">
       <h1 id="intro-title">A sensory walking<br>map for Edinburgh</h1>

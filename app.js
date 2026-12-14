@@ -1033,14 +1033,25 @@ playIntro.onclick = () => {
   playerPanel.hidden = false;
   playIntro.hidden = true;
   byId('close-film').focus();
+  playerPanel.requestFullscreen?.().catch(() => {});
 };
 
-byId('close-film').onclick = () => {
+function closeFilm() {
+  if (playerPanel.hidden) return;
+  if (document.fullscreenElement === playerPanel) document.exitFullscreen().catch(() => {});
   filmFrame.replaceChildren();
   playerPanel.hidden = true;
   playIntro.hidden = false;
   playIntro.focus();
-};
+}
+
+byId('close-film').onclick = closeFilm;
+playerPanel.addEventListener('fullscreenchange', () => {
+  if (!document.fullscreenElement) closeFilm();
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && !playerPanel.hidden) closeFilm();
+});
 
 const viewParams = new URLSearchParams(location.search);
 const mapAnchors = ['#map-view', '#navigation', '#preferences'];
