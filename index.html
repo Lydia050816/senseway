@@ -1,27 +1,36 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Senseway · Edinburgh sensory map</title><link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.css"><link rel="stylesheet" href="style.css?v=16"><script defer src="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.js"></script><script defer src="map-config.js"></script><script defer src="odour-sources.js?v=3"></script><script defer src="facilities.js"></script><script defer src="app.js?v=17"></script></head>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Senseway · Edinburgh sensory map</title><link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.css"><link rel="stylesheet" href="style.css?v=17"><script defer src="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.js"></script><script defer src="map-config.js"></script><script defer src="odour-sources.js?v=3"></script><script defer src="facilities.js"></script><script defer src="app.js?v=18"></script></head>
 <body>
-<dialog id="project-intro" class="project-intro" aria-labelledby="intro-title">
-  <div class="intro-layout">
-    <div class="intro-heading">
-      <img src="assets/ca266.svg" alt="" width="58" height="32">
-      <h1 id="intro-title">Senseway</h1>
+<div id="project-intro" hidden>
+  <section class="film-hero" aria-labelledby="intro-title">
+    <div class="film-masthead">
+      <div class="film-brand"><img src="assets/ca266.svg" alt="" width="58" height="32"><span>Senseway</span></div>
+      <a class="film-nav-link" href="?view=map">Explore the map <span aria-hidden="true">↗</span></a>
     </div>
-    <div class="intro-video">
-      <button id="play-intro" type="button" aria-label="Play the Senseway project video">
-        <span class="intro-play-icon" aria-hidden="true">▶</span>
-        <span>Watch the project film</span>
-      </button>
-      <div id="intro-player" hidden></div>
+    <button id="play-intro" type="button" aria-label="Play the Senseway project film">
+      <span class="film-play-icon" aria-hidden="true">▶</span>
+      <span>Play film</span>
+    </button>
+    <div id="intro-player" hidden>
+      <div id="film-frame"></div>
+      <button id="close-film" type="button">Close film <span aria-hidden="true">×</span></button>
     </div>
-    <div class="intro-footer">
-      <p>A sensory walking map for Edinburgh.</p>
+    <div class="film-caption">
+      <h1 id="intro-title">A sensory walking<br>map for Edinburgh</h1>
+      <a href="#project-overview">About the project <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+  <section id="project-overview" class="film-overview" aria-labelledby="overview-title">
+    <h2 id="overview-title">Explore Edinburgh with your sensory preferences</h2>
+    <p>See where the map models potential odour around the University of Edinburgh, then compare walking routes through the area.</p>
+    <div class="film-actions">
+      <a class="film-map-link" href="?view=map">Open the interactive map <span aria-hidden="true">↗</span></a>
       <a href="https://www.youtube.com/watch?v=_Qjrs-C9Efc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
-      <form method="dialog"><button id="explore-map" type="submit" autofocus>Explore the interactive map <span aria-hidden="true">→</span></button></form>
     </div>
-  </div>
-</dialog>
-<header><a class="brand" href="./"><img src="assets/ca266.svg" alt="">Senseway</a><span>University of Edinburgh</span><button id="watch-film" type="button" aria-haspopup="dialog">Watch film</button><button id="help" type="button" aria-label="About Senseway"><img src="assets/c4de6.svg" alt=""></button></header>
+  </section>
+</div>
+<div id="map-app" hidden>
+<header><a class="brand" href="./"><img src="assets/ca266.svg" alt="">Senseway</a><span>University of Edinburgh</span><a id="watch-film" href="?intro=video">Watch film</a><button id="help" type="button" aria-label="About Senseway"><img src="assets/c4de6.svg" alt=""></button></header>
 <nav class="mobile-actions" aria-label="Map tools"><a href="#navigation">Search</a><a href="#preferences">Preferences</a><button id="mobile-report" type="button">Report</button></nav>
 <div class="map-stage" id="map-view" tabindex="-1"><div id="map" aria-label="Interactive map of central Edinburgh"></div>
 <button id="legend-toggle" type="button" aria-controls="map-legends" aria-expanded="false" hidden>Map legend</button>
@@ -112,4 +121,5 @@
   <form method="dialog"><button type="submit">Back to map</button></form>
 </dialog>
 <dialog id="dialog"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div id="dialog-content"></div></dialog>
+</div>
 </body></html>

@@ -1018,33 +1018,38 @@ function loadMap(){
     sync();
   });
 }
-const intro = byId('project-intro');
+const playerPanel = byId('intro-player');
+const filmFrame = byId('film-frame');
 const playIntro = byId('play-intro');
-const introPlayer = byId('intro-player');
-const watchFilm = byId('watch-film');
-
-watchFilm.onclick = () => intro.showModal();
 
 playIntro.onclick = () => {
   const player = document.createElement('iframe');
-  player.title = 'Senseway project video';
+  player.title = 'Senseway project film';
   player.src = 'https://www.youtube-nocookie.com/embed/_Qjrs-C9Efc?autoplay=1&playsinline=1';
   player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
   player.allowFullscreen = true;
   player.referrerPolicy = 'strict-origin-when-cross-origin';
-  introPlayer.replaceChildren(player);
-  introPlayer.hidden = false;
+  filmFrame.replaceChildren(player);
+  playerPanel.hidden = false;
   playIntro.hidden = true;
-  player.focus();
+  byId('close-film').focus();
 };
 
-intro.addEventListener('close', () => {
-  introPlayer.replaceChildren();
-  introPlayer.hidden = true;
+byId('close-film').onclick = () => {
+  filmFrame.replaceChildren();
+  playerPanel.hidden = true;
   playIntro.hidden = false;
-  watchFilm.focus({preventScroll:true});
-});
+  playIntro.focus();
+};
 
-sync();
-loadMap();
-if (!location.hash || new URLSearchParams(location.search).get('intro') === 'video') intro.showModal();
+const viewParams = new URLSearchParams(location.search);
+const mapAnchors = ['#map-view', '#navigation', '#preferences'];
+const showMap = viewParams.get('intro') !== 'video' &&
+  (viewParams.get('view') === 'map' || mapAnchors.includes(location.hash));
+if (showMap) {
+  byId('map-app').hidden = false;
+  sync();
+  loadMap();
+} else {
+  byId('project-intro').hidden = false;
+}
