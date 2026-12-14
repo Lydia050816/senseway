@@ -189,7 +189,7 @@ body.is-picking #map-app :is(.map-legends,#legend-toggle){visibility:hidden}
   isolation:isolate;
   background:
     linear-gradient(180deg,#08221caa 0%,#08221c1a 32%,#08221c22 51%,#08221cf5 100%),
-    url("https://i.ytimg.com/vi/_Qjrs-C9Efc/maxresdefault.jpg") center/cover no-repeat,
+    url("assets/film-opening.jpg") center/cover no-repeat,
     #21534b;
 }
 .film-masthead{display:flex;align-items:center;justify-content:space-between;gap:12px}
@@ -211,13 +211,10 @@ body.is-picking #map-app :is(.map-legends,#legend-toggle){visibility:hidden}
   border-block:11px solid transparent;
   border-left:17px solid currentColor;
 }
-.film-caption{align-self:end}
+.film-caption{grid-row:3;align-self:end}
 .film-caption h1{max-width:950px;margin:0 0 10px;font:clamp(38px,6.6vw,96px)/1.02 Outfit,system-ui,sans-serif;font-weight:600;letter-spacing:-.045em}
 .film-caption a{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-underline-offset:4px}
-#intro-player{position:fixed;inset:0;z-index:10;background:#000}
-#intro-player:fullscreen{width:100%;height:100%}
-body:has(#intro-player:not([hidden])){overflow:hidden}
-.film-hero:has(#intro-player:not([hidden])){z-index:10}
+#intro-player{position:absolute;inset:0;z-index:1;background:#000}
 #film-frame,#film-frame iframe{display:block;width:100%;height:100%;border:0}
 #close-film{
   position:absolute;top:max(10px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));

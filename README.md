@@ -3,7 +3,7 @@
 **爱丁堡步行感官地图 · 气味研究演示版**
 **An Edinburgh sensory walking map · Odour research demo**
 
-[**打开体验版首页 · Open the Senseway demo**](https://lydia050816.github.io/senseway/?intro=video&v=20) · [直接进入地图 · Skip to the map](https://lydia050816.github.io/senseway/?view=map) · [中文](#中文) · [English](#english)
+[**打开体验版首页 · Open the Senseway demo**](https://lydia050816.github.io/senseway/?intro=video&v=21) · [直接进入地图 · Skip to the map](https://lydia050816.github.io/senseway/?view=map) · [中文](#中文) · [English](#english)
 
 ## 项目演示视频 · Project demo
 
@@ -11,7 +11,7 @@ Senseway 是一款以爱丁堡大学周边为试点的感官步行地图。项�
 
 Senseway is a sensory walking map prototype for the area around the University of Edinburgh. It uses potential odour sources mapped in OpenStreetMap to explore how sensory preferences can inform walking-route choices.
 
-[**在体验版观看视频 · Watch the film in the demo**](https://lydia050816.github.io/senseway/?intro=video&v=20) · [**在 YouTube 观看 Senseway 演示 · Watch the Senseway demo on YouTube**](https://www.youtube.com/watch?v=_Qjrs-C9Efc)
+[**在体验版观看视频 · Watch the film in the demo**](https://lydia050816.github.io/senseway/?intro=video&v=21) · [**在 YouTube 观看 Senseway 演示 · Watch the Senseway demo on YouTube**](https://www.youtube.com/watch?v=_Qjrs-C9Efc)
 
 
 ## 中文

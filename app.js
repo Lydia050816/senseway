@@ -1025,30 +1025,24 @@ const playIntro = byId('play-intro');
 playIntro.onclick = () => {
   const player = document.createElement('iframe');
   player.title = 'Senseway project film';
-  player.src = 'https://www.youtube-nocookie.com/embed/_Qjrs-C9Efc?autoplay=1&playsinline=1';
-  player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-  player.allowFullscreen = true;
+  player.src = 'https://www.youtube-nocookie.com/embed/_Qjrs-C9Efc?autoplay=1&playsinline=1&fs=0';
+  player.allow = 'autoplay; encrypted-media; picture-in-picture';
   player.referrerPolicy = 'strict-origin-when-cross-origin';
   filmFrame.replaceChildren(player);
   playerPanel.hidden = false;
   playIntro.hidden = true;
-  byId('close-film').focus();
-  playerPanel.requestFullscreen?.().catch(() => {});
+  byId('close-film').focus({preventScroll:true});
 };
 
 function closeFilm() {
   if (playerPanel.hidden) return;
-  if (document.fullscreenElement === playerPanel) document.exitFullscreen().catch(() => {});
   filmFrame.replaceChildren();
   playerPanel.hidden = true;
   playIntro.hidden = false;
-  playIntro.focus();
+  playIntro.focus({preventScroll:true});
 }
 
 byId('close-film').onclick = closeFilm;
-playerPanel.addEventListener('fullscreenchange', () => {
-  if (!document.fullscreenElement) closeFilm();
-});
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && !playerPanel.hidden) closeFilm();
 });
