@@ -11,7 +11,7 @@ Senseway 是一款以爱丁堡大学周边为试点的感官步行地图。项�
 
 Senseway is a sensory walking map prototype for the area around the University of Edinburgh. It uses potential odour sources mapped in OpenStreetMap to explore how sensory preferences can inform walking-route choices.
 
-[**在 YouTube 观看 Senseway 演示 · Watch the Senseway demo on YouTube**](https://www.youtube.com/watch?v=_Qjrs-C9Efc)
+[**在体验版观看视频 · Watch the film in the demo**](https://lydia050816.github.io/senseway/?intro=video) · [**在 YouTube 观看 Senseway 演示 · Watch the Senseway demo on YouTube**](https://www.youtube.com/watch?v=_Qjrs-C9Efc)
 
 
 ## 中文

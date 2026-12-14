@@ -1021,6 +1021,9 @@ function loadMap(){
 const intro = byId('project-intro');
 const playIntro = byId('play-intro');
 const introPlayer = byId('intro-player');
+const watchFilm = byId('watch-film');
+
+watchFilm.onclick = () => intro.showModal();
 
 playIntro.onclick = () => {
   const player = document.createElement('iframe');
@@ -1039,9 +1042,9 @@ intro.addEventListener('close', () => {
   introPlayer.replaceChildren();
   introPlayer.hidden = true;
   playIntro.hidden = false;
-  byId('map-view').focus({preventScroll:true});
+  watchFilm.focus({preventScroll:true});
 });
 
 sync();
 loadMap();
-if (!location.hash) intro.showModal();
+if (!location.hash || new URLSearchParams(location.search).get('intro') === 'video') intro.showModal();

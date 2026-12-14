@@ -242,3 +242,24 @@ body:has(.project-intro[open]){overflow:hidden}
   .intro-footer p{flex-basis:100%}
   .intro-footer form,#explore-map{width:100%}
 }
+
+#watch-film{
+  margin-left:auto;
+  min-height:44px;
+  padding:8px 12px;
+  border:1px solid #a7cfca;
+  border-radius:10px;
+  background:#fff;
+  color:#214a49;
+  font-weight:600;
+  white-space:nowrap;
+}
+header #help{margin-left:0}
+@media(max-width:760px){
+  #watch-film{padding-inline:8px;font-size:14px}
+}
+@media(max-width:360px){
+  header{gap:4px;padding-inline:10px}
+  .brand{font-size:21px}
+  .brand img{width:36px}
+}
