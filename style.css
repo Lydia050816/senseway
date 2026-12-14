@@ -18,13 +18,6 @@ main{flex:1;display:grid;grid-template-columns:minmax(215px,23fr) minmax(0,43fr)
   .pref{min-height:86px;padding:10px}
   .pref:nth-child(3){min-height:75px}
 }
-@media(max-width:560px){
-  header>span{display:none}
-  main{grid-template-columns:minmax(0,1fr);padding-inline:12px}
-  .centre{grid-column:1}
-  .routebox{padding:10px}
-  #map-status{font-size:.8rem;padding:6px 8px}
-}
 .place .endpoint{display:block;width:100%;text-align:left;border:1px solid white;border-radius:12px;background:#e6ebeb;padding:7px 10px;margin-top:8px;font-family:Outfit,system-ui,sans-serif}
 .endpoint[aria-pressed=true]{background:#bbefe5;border-color:#287c78}
 #steps{max-height:32vh;overflow:auto;padding-left:24px;margin-bottom:0}
@@ -127,3 +120,55 @@ body.is-picking .incident-map-marker{pointer-events:none!important}
 #incident-category-options input{width:auto;margin:0;accent-color:var(--incident-colour)}
 #incident-category-options label:has(:checked){border-color:var(--incident-colour);background:color-mix(in srgb,var(--incident-colour) 12%,white)}
 @media(max-width:350px){.map-legend{font-size:11px;padding-inline:7px}}
+
+header{z-index:3}
+.mobile-actions,.return-to-map,#legend-toggle{display:none}
+
+@media(max-width:760px){
+  body{display:block;background:#eef5f3}
+  header{align-items:center;justify-content:space-between;padding:6px 14px 2px;background:#f8fffd}
+  header>span{display:none}
+  .brand{gap:6px;font-size:25px}
+  .brand img{width:46px}
+  header #help{display:grid;place-items:center;width:44px;height:44px}
+  .mobile-actions{display:flex;gap:8px;padding:0 12px 10px;background:#f8fffd}
+  .mobile-actions :is(a,button),.return-to-map{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border:1px solid #a7cfca;border-radius:10px;background:#fff;color:#214a49;font-weight:600;text-decoration:none}
+  .mobile-actions>*{flex:1}
+  .mobile-actions #mobile-report{background:#176c64;border-color:#176c64;color:#fff}
+  .map-stage{position:relative;height:clamp(300px,52vh,580px);height:clamp(300px,52svh,580px);isolation:isolate}
+  #map{inset:0;height:100%}
+  #map::after{display:none}
+  #map .mapboxgl-ctrl button{min-width:44px;min-height:44px}
+  .map-legends:not([hidden]){position:absolute;inset:56px 8px auto auto;flex-wrap:wrap;max-width:calc(100% - 16px)}
+  #legend-toggle:not([hidden]){display:block;position:absolute;z-index:3;top:6px;right:8px;min-height:44px;padding:8px 12px;border:1px solid #a7cfca;border-radius:10px;background:white;color:#214a49;font-weight:600}
+  #legend-toggle[aria-expanded="false"] + .map-legends{display:none}
+  .map-legend{padding:5px 8px;font-size:11px}
+  main{display:flex;flex-direction:column;gap:12px;padding:0 12px max(20px,env(safe-area-inset-bottom))}
+  .centre{order:-1;display:block;min-height:0;padding:0}
+  #map-status{margin:0;padding:8px 2px;background:transparent;font-size:.85rem}
+  #map-status:empty{display:none}
+  .routebox{width:100%;padding:12px;background:#fff}
+  .navigation,.preferences{scroll-margin-top:10px;padding:12px;background:#f8fffd}
+  .chips{margin:10px 0}
+  .return-to-map{margin:0 0 12px}
+  .prefs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  :is(.search-row,.search-results,.chips,.routebox,.actions,.incident-location-actions,.incident-form-actions) button,
+  #report-incident,.close,#incident-reply-form button,#incident-success button{min-height:44px}
+  .close,#incident-reply-form button{min-width:44px}
+  #directions summary{cursor:pointer;min-height:44px;padding:10px 0}
+  :is(input:not([type=checkbox]),select,textarea){font-size:16px}
+  .place input{margin-top:0}
+  .search-row{margin-top:8px}
+  dialog{max-height:calc(100dvh - 24px);padding:16px;overscroll-behavior:contain}
+  body.is-picking{overflow:hidden}
+  body.is-picking .mobile-actions{visibility:hidden}
+  body.is-picking #map{position:fixed;inset:0;height:100dvh;z-index:4}
+  body.is-picking .map-stage{z-index:4}
+  body.is-picking :is(.map-legends,#legend-toggle){visibility:hidden}
+  #incident-pick:not([hidden]){display:flex;align-items:center;top:max(8px,env(safe-area-inset-top))}
+  #incident-pick button{min-height:44px}
+}
+@media(max-width:360px){
+  .place{padding:10px;gap:8px}
+  .place img{width:24px;height:24px}
+}

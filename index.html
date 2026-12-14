@@ -1,6 +1,10 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Senseway · Edinburgh sensory map</title><link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.css"><link rel="stylesheet" href="style.css?v=13"><script defer src="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.js"></script><script defer src="map-config.js"></script><script defer src="odour-sources.js?v=3"></script><script defer src="facilities.js"></script><script defer src="app.js?v=14"></script></head>
-<body><div id="map" aria-label="Interactive map of central Edinburgh"></div>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Senseway · Edinburgh sensory map</title><link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.css"><link rel="stylesheet" href="style.css?v=14"><script defer src="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.js"></script><script defer src="map-config.js"></script><script defer src="odour-sources.js?v=3"></script><script defer src="facilities.js"></script><script defer src="app.js?v=15"></script></head>
+<body>
+<header><a class="brand" href="./"><img src="assets/ca266.svg" alt="">Senseway</a><span>University of Edinburgh</span><button id="help" type="button" aria-label="About Senseway"><img src="assets/c4de6.svg" alt=""></button></header>
+<nav class="mobile-actions" aria-label="Map tools"><a href="#navigation">Search</a><a href="#preferences">Preferences</a><button id="mobile-report" type="button">Report</button></nav>
+<div class="map-stage" id="map-view"><div id="map" aria-label="Interactive map of central Edinburgh"></div>
+<button id="legend-toggle" type="button" aria-controls="map-legends" aria-expanded="false" hidden>Map legend</button>
 <div id="map-legends" class="map-legends" hidden>
 <section id="community-legend" class="map-legend" aria-label="Community reports legend">
   <strong>Community reports</strong><ul id="community-legend-items"></ul>
@@ -11,13 +15,13 @@
   <span class="odour-legend-key"><i aria-hidden="true"></i> Modelled boundary</span>
 </section>
 </div>
-<header><a class="brand" href="./"><img src="assets/ca266.svg" alt="">Senseway</a><span>University of Edinburgh</span><button id="help" type="button" aria-label="About Senseway"><img src="assets/c4de6.svg" alt=""></button></header>
+</div>
 <main>
-<aside class="navigation"><h2>Navigation</h2><div class="place"><img src="assets/15d06.svg" alt=""><span>Starting point<form class="endpoint-search" data-endpoint="start"><label class="sr-only" for="start-query">Search starting point</label><div class="search-row"><input id="start-query" type="search" value="Bristo Square" maxlength="256" required><button type="submit">Search</button></div><div id="start-results" class="search-results"></div></form></span></div><div class="place"><img src="assets/3a082.svg" alt=""><span>Destination<form class="endpoint-search" data-endpoint="end"><label class="sr-only" for="end-query">Search destination</label><div class="search-row"><input id="end-query" type="search" value="Main Library" maxlength="256" required><button type="submit">Search</button></div><div id="end-results" class="search-results"></div></form></span></div>
+<aside class="navigation" id="navigation" tabindex="-1"><h2>Navigation</h2><div class="place"><img src="assets/15d06.svg" alt=""><span>Starting point<form class="endpoint-search" data-endpoint="start"><label class="sr-only" for="start-query">Search starting point</label><div class="search-row"><input id="start-query" type="search" value="Bristo Square" maxlength="256" required><button type="submit">Search</button></div><div id="start-results" class="search-results"></div></form></span></div><div class="place"><img src="assets/3a082.svg" alt=""><span>Destination<form class="endpoint-search" data-endpoint="end"><label class="sr-only" for="end-query">Search destination</label><div class="search-row"><input id="end-query" type="search" value="Main Library" maxlength="256" required><button type="submit">Search</button></div><div id="end-results" class="search-results"></div></form></span></div>
 <div class="chips"><button data-place="wellbeing" aria-pressed="false">Well-being room</button><button data-place="toilets" aria-pressed="false">Toilets</button><button data-place="library" aria-pressed="false">Library</button></div>
-<h2>Place details</h2><article class="detail" aria-live="polite"><img id="place-photo" class="photo" alt="" hidden><h3 id="place-title">Main Library</h3><p id="place-detail">Library · 30 George Square, Edinburgh</p><a id="place-source" hidden></a><small id="place-credit" hidden><a id="place-photo-source"></a></small></article></aside>
+<a class="return-to-map" href="#map-view">Back to map</a><h2>Place details</h2><article class="detail" aria-live="polite"><img id="place-photo" class="photo" alt="" hidden><h3 id="place-title">Main Library</h3><p id="place-detail">Library · 30 George Square, Edinburgh</p><a id="place-source" hidden></a><small id="place-credit" hidden><a id="place-photo-source"></a></small></article></aside>
 <section class="centre" aria-label="Route comparison"><p id="map-status" role="status"></p><div class="routebox"><h2>Walking directions</h2><div id="routes"></div><p id="route-detail" aria-live="polite"></p><details id="directions" hidden><summary>Turn-by-turn directions</summary><ol id="steps"></ol></details></div></section>
-<aside class="preferences"><h2>My preferences</h2><div class="prefs">
+<aside class="preferences" id="preferences" tabindex="-1"><h2>My preferences</h2><div class="prefs">
 <label class="pref noise">Prefer less noise<input type="checkbox" data-layer="noise"></label>
 <label class="pref light">Avoid bright lighting<input type="checkbox" data-layer="light" checked></label>
 <label class="pref smell">Avoid strong smells<input type="checkbox" data-layer="smell" checked></label>

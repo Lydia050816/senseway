@@ -80,7 +80,9 @@ let selectedFacility=null;
 let map;
 function sync(){
   const active=preferences.filter(box=>box.checked).map(box=>box.dataset.layer);
-  byId('map-legends').hidden=!map?.getLayer('incident-fill');
+  const showLegends=Boolean(map?.getLayer('incident-fill'));
+  byId('map-legends').hidden=!showLegends;
+  byId('legend-toggle').hidden=!showLegends;
   odourLegend.hidden=!active.includes('smell')||!map?.getLayer('smell');
   for(const key of Object.keys(names)) {
     if(map?.getLayer(key)) map.setLayoutProperty(key,'visibility',active.includes(key)?'visible':'none');
@@ -677,10 +679,18 @@ function finishIncidentPick(point) {
   pickingIncident=false;
   pickBanner.hidden=true;
   document.body.classList.remove('is-picking');
+  map?.resize();
   if(point) setIncidentPoint(point.lng,point.lat,'Map location');
   incidentDialog.showModal();
 }
-byId('report-incident').onclick=()=>incidentDialog.showModal();
+const legendToggle=byId('legend-toggle');
+legendToggle.onclick=()=>{
+  const expanded=legendToggle.getAttribute('aria-expanded')==='true';
+  legendToggle.setAttribute('aria-expanded',String(!expanded));
+};
+for(const id of ['report-incident','mobile-report']) {
+  byId(id).onclick=()=>incidentDialog.showModal();
+}
 byId('incident-location').onclick=()=>{
   if(!map?.getSource('incidents')) {
     incidentStatus.textContent='Wait for the map to load before choosing a location.';
@@ -692,7 +702,8 @@ byId('incident-location').onclick=()=>{
   pickingIncident=true;
   pickBanner.hidden=false;
   document.body.classList.add('is-picking');
-  map.getCanvas().focus();
+  map.resize();
+  map.getCanvas().focus({preventScroll:true});
 };
 pickBanner.querySelector('button').onclick=()=>finishIncidentPick();
 document.addEventListener('keydown',event=>{
@@ -929,7 +940,7 @@ function addIncidentLayers(activeMap) {
   renderIncidents();
   refreshIncidents();
 }
-byId('incident-success').addEventListener('close',()=>byId('report-incident').focus());
+byId('incident-success').addEventListener('close',()=>document.querySelector(matchMedia('(max-width:760px)').matches?'#mobile-report':'#report-incident').focus());
 setInterval(()=>{
   refreshIncidents();
   refreshDiscussion();
