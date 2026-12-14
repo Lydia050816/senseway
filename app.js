@@ -1018,5 +1018,30 @@ function loadMap(){
     sync();
   });
 }
+const intro = byId('project-intro');
+const playIntro = byId('play-intro');
+const introPlayer = byId('intro-player');
+
+playIntro.onclick = () => {
+  const player = document.createElement('iframe');
+  player.title = 'Senseway project video';
+  player.src = 'https://www.youtube-nocookie.com/embed/_Qjrs-C9Efc?autoplay=1&playsinline=1';
+  player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  player.allowFullscreen = true;
+  player.referrerPolicy = 'strict-origin-when-cross-origin';
+  introPlayer.replaceChildren(player);
+  introPlayer.hidden = false;
+  playIntro.hidden = true;
+  player.focus();
+};
+
+intro.addEventListener('close', () => {
+  introPlayer.replaceChildren();
+  introPlayer.hidden = true;
+  playIntro.hidden = false;
+  byId('map-view').focus({preventScroll:true});
+});
+
 sync();
 loadMap();
+if (!location.hash) intro.showModal();

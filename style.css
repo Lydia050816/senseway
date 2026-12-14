@@ -172,3 +172,73 @@ header{z-index:3}
   .place{padding:10px;gap:8px}
   .place img{width:24px;height:24px}
 }
+
+.project-intro{
+  position:fixed;
+  inset:0;
+  margin:0;
+  width:100%;
+  height:100%;
+  max-width:none;
+  max-height:none;
+  padding:0;
+  border:0;
+  border-radius:0;
+  overflow:auto;
+  color:#fff;
+  background:#102d2b;
+}
+body:has(.project-intro[open]){overflow:hidden}
+.project-intro::backdrop{background:#102d2b}
+.intro-layout{
+  display:grid;
+  grid-template-rows:auto minmax(240px,1fr) auto;
+  min-height:100%;
+  max-width:1600px;
+  margin-inline:auto;
+  padding:clamp(12px,3vw,44px);
+  gap:clamp(12px,2vw,24px);
+}
+.intro-heading{display:flex;align-items:center;gap:8px}
+.intro-heading h1{margin:0;font:clamp(24px,4vw,48px)/1.2 "Krona One",system-ui,sans-serif}
+.intro-video{position:relative;display:grid;min-width:0;min-height:0;border-radius:18px;overflow:hidden;background:#071715}
+#play-intro:not([hidden]){
+  display:grid;
+  place-content:center;
+  justify-items:center;
+  gap:12px;
+  width:100%;
+  height:100%;
+  min-height:240px;
+  padding:18px;
+  border:0;
+  color:#fff;
+  font-size:clamp(16px,2vw,23px);
+  font-weight:600;
+  background:linear-gradient(#071e2380,#081f24b0),url("https://i.ytimg.com/vi/_Qjrs-C9Efc/maxresdefault.jpg") center/cover,#163e39;
+}
+.intro-play-icon{
+  display:grid;
+  place-items:center;
+  width:clamp(56px,7vw,88px);
+  aspect-ratio:1;
+  padding-left:4px;
+  border-radius:50%;
+  background:#fff;
+  color:#16564f;
+  font-size:clamp(20px,3vw,32px);
+}
+#intro-player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.intro-footer{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px}
+.intro-footer p{flex:1;margin:0;font-size:clamp(15px,1.6vw,22px)}
+.intro-footer a{display:inline-flex;align-items:center;min-height:44px;font-size:15px}
+#explore-map{min-height:44px;padding:10px 16px;border:0;border-radius:10px;background:#b7eee3;color:#133d36;font-weight:600}
+.project-intro :is(button,a):focus-visible{outline:3px solid #8fe4d7;outline-offset:3px}
+#play-intro:focus-visible{outline-offset:-5px}
+@media(max-width:600px){
+  .intro-layout{grid-template-rows:auto auto auto;align-content:center;padding:14px}
+  .intro-video{aspect-ratio:16/10}
+  #play-intro:not([hidden]){min-height:0}
+  .intro-footer p{flex-basis:100%}
+  .intro-footer form,#explore-map{width:100%}
+}
